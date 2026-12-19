@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script src="/bennyshub/shared/usage-analytics.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Benny's Matchy Match</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="/bennyshub/images/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/bennyshub/images/favicon-16.png">
+    <link rel="stylesheet" href="style.css?v=2026.12.19.1">
+</head>
+<body>
+    <div id="game-container">
+        <div id="header">
+            <div id="score-display" style="display: none;">Score - P1: 0 P2: 0</div>
+            <div id="turn-display" style="display: none;">Turn: Player 1</div>
+        </div>
+        <div id="main-content">
+            <!-- Content will be injected here by JavaScript -->
+        </div>
+    </div>
+
+    <!-- Audio elements for sound effects -->
+    <div id="audio-container"></div>
+
+    <!-- Load shared voice manager first -->
+    <script src="/bennyshub/shared/platform.js"></script>
+    <script src="/bennyshub/shared/scan-status-badge.js"></script>
+    <script src="/bennyshub/shared/choice-scan.js"></script>
+<script src="/bennyshub/shared/choice-scan-adapter.js"></script>
+    <link rel="stylesheet" href="/bennyshub/shared/scan-status-badge.css">
+    <script src="/bennyshub/shared/voice-manager.js"></script>
+<script src="/bennyshub/shared/communication-channel.js"></script>
+<script src="/bennyshub/shared/communication-speech.js"></script>
+    <script src="/bennyshub/shared/ios-audio-fix.js"></script>
+    <script src="/bennyshub/shared/scan-manager.js"></script>
+    <script src="script.js?v=2026.12.19.1"></script>
+<script src="scan-access.js?v=2026.12.19.1"></script>
+</body>
+</html>

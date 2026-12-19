@@ -1,0 +1,12 @@
+# Windows and editor clutter
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Local-only: kept on this computer, not published (the website repo did not track these either).
+/packs/SOUNDS-TODO.md
+/tools/
+
+# Made by .github/publish.cjs (the Pages workflow; --list for local offline tests).
+/offline.json
+/_site/
