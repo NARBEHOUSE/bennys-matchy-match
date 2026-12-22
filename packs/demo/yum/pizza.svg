@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128" stroke-linecap="round" stroke-linejoin="round">
+<title>Pizza</title>
+<defs><linearGradient id="cocoa" x1=".35" x2=".65" y2="1"><stop stop-color="#f2b271"/><stop offset=".58" stop-color="#d98847"/><stop offset="1" stop-color="#a05039"/></linearGradient>
+<linearGradient id="honey" x1=".35" x2=".65" y2="1"><stop stop-color="#ffe776"/><stop offset=".58" stop-color="#ffb72d"/><stop offset="1" stop-color="#ff6924"/></linearGradient>
+<linearGradient id="sunset" x1=".35" x2=".65" y2="1"><stop stop-color="#ff9d60"/><stop offset=".58" stop-color="#ff5643"/><stop offset="1" stop-color="#b82d51"/></linearGradient></defs>
+<g transform="translate(64 64) scale(.94) translate(-64 -64)">
+<path d="M22 37Q58 7 113 37L60 117L41 78Q37 92 32 80L31 61Z" fill="url(#honey)" stroke="#251f52" stroke-width="4.3"/>
+<path d="M17 44Q3 35 20 25Q60 0 110 24Q129 35 111 45Q63 23 17 44Z" fill="url(#cocoa)" stroke="#251f52" stroke-width="4.3"/>
+<path d="M26 30Q46 18 60 19" fill="none" stroke="#ffffff" stroke-width="3.3"/>
+<ellipse cx="43" cy="51" rx="11" ry="10" fill="url(#sunset)" stroke="#251f52" stroke-width="3.4"/>
+<ellipse cx="83" cy="54" rx="12" ry="11" fill="url(#sunset)" stroke="#251f52" stroke-width="3.4"/>
+<ellipse cx="60" cy="84" rx="10" ry="10" fill="url(#sunset)" stroke="#251f52" stroke-width="3.4"/>
+<path d="M37 50L40 47M78 52L81 49M55 83L58 80" fill="none" stroke="#ffffff" stroke-width="3.3"/>
+<ellipse cx="62" cy="38" rx="4" ry="4" fill="#251f52" stroke="none"/>
+<ellipse cx="60" cy="62" rx="4" ry="4" fill="#251f52" stroke="none"/>
+<ellipse cx="79" cy="74" rx="3" ry="3" fill="#251f52" stroke="none"/>
+<path d="M46 67L53 70M67 47L64 53M60 102L64 99" fill="none" stroke="#2a9853" stroke-width="3.6"/>
+</g>
+</svg>

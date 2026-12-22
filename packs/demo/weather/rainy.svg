@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128" stroke-linecap="round" stroke-linejoin="round">
+<title>Rainy</title>
+<defs><linearGradient id="blue" x1=".35" x2=".65" y2="1"><stop stop-color="#8bdfff"/><stop offset=".58" stop-color="#438efb"/><stop offset="1" stop-color="#354cba"/></linearGradient>
+<linearGradient id="gray" x1=".35" x2=".65" y2="1"><stop stop-color="#c8dffc"/><stop offset=".58" stop-color="#96b1e9"/><stop offset="1" stop-color="#6a71b8"/></linearGradient></defs>
+<g transform="translate(64 64) scale(.94) translate(-64 -64)">
+<path d="M26 81C-4 81 3 39 27 42C31 6 82 4 89 31Q110 27 110 50C132 60 123 82 100 81Z" fill="url(#gray)" stroke="#251f52" stroke-width="4.3"/>
+<path d="M15 60Q14 47 33 48Q35 24 57 21Q83 21 85 43Q104 36 104 55Q111 55 113 64Q100 56 92 65Q70 58 58 65Q41 51 15 60" fill="#c3e8ff" stroke="none"/>
+<path d="M44 33Q49 27 59 27" fill="none" stroke="#ffffff" stroke-width="3.3"/>
+<g transform="translate(44 54) scale(0.8)">
+<ellipse cx="0" cy="0" rx="6" ry="7.7" fill="#251f52" stroke="none"/>
+<ellipse cx="-1.6" cy="-2.7" rx="2.3" ry="2.3" fill="#fff" stroke="none"/>
+<ellipse cx="2.2" cy="2" rx="1.1" ry="1.1" fill="#8e9eff" stroke="none"/>
+</g>
+<g transform="translate(84 54) scale(0.8)">
+<ellipse cx="0" cy="0" rx="6" ry="7.7" fill="#251f52" stroke="none"/>
+<ellipse cx="-1.6" cy="-2.7" rx="2.3" ry="2.3" fill="#fff" stroke="none"/>
+<ellipse cx="2.2" cy="2" rx="1.1" ry="1.1" fill="#8e9eff" stroke="none"/>
+</g>
+<ellipse cx="35" cy="65" rx="7" ry="3.6" fill="#ff887b" stroke="none"/>
+<g transform="translate(128 0) scale(-1 1)">
+<ellipse cx="35" cy="65" rx="7" ry="3.6" fill="#ff887b" stroke="none"/>
+</g>
+<path d="M57 65Q64 72 71 65" fill="none" stroke="#251f52" stroke-width="3"/>
+<g transform="translate(28 98) rotate(12)">
+<path d="M0-12Q-16 10 0 11Q16 10 0-12Z" fill="url(#blue)" stroke="#251f52" stroke-width="3.4"/>
+<path d="M-3 1L-3 4" fill="none" stroke="#fffef6" stroke-width="2.8"/>
+</g>
+<g transform="translate(62 106) rotate(12)">
+<path d="M0-12Q-16 10 0 11Q16 10 0-12Z" fill="url(#blue)" stroke="#251f52" stroke-width="3.4"/>
+<path d="M-3 1L-3 4" fill="none" stroke="#fffef6" stroke-width="2.8"/>
+</g>
+<g transform="translate(96 98) rotate(12)">
+<path d="M0-12Q-16 10 0 11Q16 10 0-12Z" fill="url(#blue)" stroke="#251f52" stroke-width="3.4"/>
+<path d="M-3 1L-3 4" fill="none" stroke="#fffef6" stroke-width="2.8"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128" stroke-linecap="round" stroke-linejoin="round">
+<title>Rocket</title>
+<defs><linearGradient id="milk" x1=".35" x2=".65" y2="1"><stop stop-color="#fffef6"/><stop offset=".58" stop-color="#fffaf2"/><stop offset="1" stop-color="#dcccf3"/></linearGradient>
+<linearGradient id="honey" x1=".35" x2=".65" y2="1"><stop stop-color="#ffe776"/><stop offset=".58" stop-color="#ffb72d"/><stop offset="1" stop-color="#ff6924"/></linearGradient>
+<linearGradient id="orange" x1=".35" x2=".65" y2="1"><stop stop-color="#ffc84d"/><stop offset=".58" stop-color="#ff9038"/><stop offset="1" stop-color="#f0522e"/></linearGradient>
+<linearGradient id="sunset" x1=".35" x2=".65" y2="1"><stop stop-color="#ff9d60"/><stop offset=".58" stop-color="#ff5643"/><stop offset="1" stop-color="#b82d51"/></linearGradient>
+<linearGradient id="blue" x1=".35" x2=".65" y2="1"><stop stop-color="#8bdfff"/><stop offset=".58" stop-color="#438efb"/><stop offset="1" stop-color="#354cba"/></linearGradient>
+<linearGradient id="dusk" x1=".35" x2=".65" y2="1"><stop stop-color="#7c7aa7"/><stop offset=".58" stop-color="#4f477a"/><stop offset="1" stop-color="#272152"/></linearGradient></defs>
+<g transform="translate(64 64) scale(.94) translate(-64 -64)">
+<g transform="rotate(38 64 64)">
+<path d="M50 65Q22 66 22 105L51 93M78 65Q106 66 106 105L77 93" fill="url(#sunset)" stroke="#251f52" stroke-width="4.3"/>
+<path d="M48 94Q42 109 64 123Q86 109 80 94Z" fill="url(#orange)" stroke="#251f52" stroke-width="4.3"/>
+<path d="M56 97Q54 106 64 115Q74 106 72 97" fill="#fff375" stroke="none"/>
+<rect x="46" y="81" width="36" height="17" rx="5" fill="url(#dusk)" stroke="#251f52" stroke-width="4.3"/>
+<path d="M46 89Q29 37 64 5Q99 37 82 89Z" fill="url(#milk)" stroke="#251f52" stroke-width="4.3"/>
+<path d="M66 86Q88 50 68 14Q94 47 80 86" fill="#afd2f8" stroke="none"/>
+<path d="M46 33Q51 17 64 5Q77 17 82 33Z" fill="url(#sunset)" stroke="#251f52" stroke-width="3.6"/>
+<ellipse cx="64" cy="55" rx="14" ry="14" fill="url(#blue)" stroke="#251f52" stroke-width="4.3"/>
+<path d="M57 53Q58 48 63 48" fill="none" stroke="#ffffff" stroke-width="3.3"/>
+<path d="M49 80H79" fill="none" stroke="#fa4d50" stroke-width="5"/>
+</g>
+<g transform="translate(27 32) scale(0.85)">
+<path d="M0-12Q2-2 10 0Q2 2 0 12Q-2 2-10 0Q-2-2 0-12Z" fill="url(#honey)" stroke="#251f52" stroke-width="2.8"/>
+</g>
+<g transform="translate(91 104) scale(0.68)">
+<path d="M0-12Q2-2 10 0Q2 2 0 12Q-2 2-10 0Q-2-2 0-12Z" fill="url(#honey)" stroke="#251f52" stroke-width="2.8"/>
+</g>
+</g>
+</svg>

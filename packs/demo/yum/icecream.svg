@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128" stroke-linecap="round" stroke-linejoin="round">
+<title>Ice Cream</title>
+<defs><linearGradient id="rose" x1=".35" x2=".65" y2="1"><stop stop-color="#ffc9bb"/><stop offset=".58" stop-color="#ff92a1"/><stop offset="1" stop-color="#ee547c"/></linearGradient>
+<linearGradient id="honey" x1=".35" x2=".65" y2="1"><stop stop-color="#ffe776"/><stop offset=".58" stop-color="#ffb72d"/><stop offset="1" stop-color="#ff6924"/></linearGradient></defs>
+<g transform="translate(64 64) scale(.94) translate(-64 -64)">
+<path d="M33 59L57 114Q64 126 71 114L95 59Z" fill="url(#honey)" stroke="#251f52" stroke-width="4.3"/>
+<path d="M47 83L60 70M54 97L80 71M62 110L80 92M48 72L75 99M66 72L84 89M50 91L68 109" fill="none" stroke="#bd5b36" stroke-width="2.5"/>
+<path d="M27 62Q16 52 35 43Q28 29 51 25Q72 23 70 7Q95 11 92 34Q106 40 99 55Q119 68 98 77H78Q78 91 70 89Q63 88 63 77H28Q9 72 27 62Z" fill="url(#rose)" stroke="#251f52" stroke-width="4.3"/>
+<path d="M35 43Q42 51 72 43Q87 39 92 34M27 62Q39 72 75 65Q91 61 99 55" fill="none" stroke="#251f52" stroke-width="3.2"/>
+<path d="M43 36L51 33M33 56H42M72 31L80 24" fill="none" stroke="#ffffff" stroke-width="3.3"/>
+<path d="M53 56L58 59M79 72L83 69" fill="none" stroke="#ffe86d" stroke-width="3.8"/>
+<path d="M76 50L80 55M44 72L51 71" fill="none" stroke="#9f4a9a" stroke-width="3.6"/>
+<g transform="translate(108 24) scale(0.76)">
+<path d="M0-12Q2-2 10 0Q2 2 0 12Q-2 2-10 0Q-2-2 0-12Z" fill="url(#honey)" stroke="#251f52" stroke-width="2.8"/>
+</g>
+<g transform="translate(18 85) scale(0.54)">
+<path d="M0-12Q2-2 10 0Q2 2 0 12Q-2 2-10 0Q-2-2 0-12Z" fill="url(#honey)" stroke="#251f52" stroke-width="2.8"/>
+</g>
+</g>
+</svg>

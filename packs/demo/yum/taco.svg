@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128" stroke-linecap="round" stroke-linejoin="round">
+  <title>Taco</title>
+  <defs>
+    <linearGradient id="honey" x1=".35" x2=".65" y2="1"><stop stop-color="#ffe776"/><stop offset=".58" stop-color="#ffb72d"/><stop offset="1" stop-color="#ff6924"/></linearGradient>
+    <linearGradient id="sunset" x1=".35" x2=".65" y2="1"><stop stop-color="#ff9d60"/><stop offset=".58" stop-color="#ff5643"/><stop offset="1" stop-color="#b82d51"/></linearGradient>
+    <linearGradient id="chocolate" x1=".35" x2=".65" y2="1"><stop stop-color="#b27045"/><stop offset=".58" stop-color="#955334"/><stop offset="1" stop-color="#592c44"/></linearGradient>
+    <linearGradient id="leaf" x1=".35" x2=".65" y2="1"><stop stop-color="#cdf962"/><stop offset=".58" stop-color="#70dc62"/><stop offset="1" stop-color="#179878"/></linearGradient>
+    <linearGradient id="banana" x1=".35" x2=".65" y2="1"><stop stop-color="#fffba0"/><stop offset=".58" stop-color="#ffe54d"/><stop offset="1" stop-color="#ffb324"/></linearGradient>
+  </defs>
+  <g transform="translate(64 64) scale(0.94) translate(-64 -64)">
+    <g transform="rotate(-9 64 64)">
+      <path d="M12 87C7 19 112 -3 120 75L115 93L30 97Z" fill="url(#honey)" stroke="#251f52" stroke-width="4.3"/>
+      <path d="M14 89Q4 87 9 76C-2 71 6 59 16 60Q6 44 21 44Q16 29 34 34Q33 21 47 25Q54 8 67 23Q79 12 87 30Q101 19 106 39Q122 37 117 53Q130 60 120 68Q115 75 100 74Z" fill="url(#leaf)" stroke="#251f52" stroke-width="3.8"/>
+      <path d="M16 80Q10 67 22 62Q19 51 36 49Q31 37 48 40Q54 23 69 34Q78 26 84 41Q105 23 110 51Q126 51 116 74Z" fill="url(#chocolate)" stroke="#251f52" stroke-width="3.2"/>
+      <path d="M17 43L30 39L36 50L23 56ZM52 37L66 31L73 43L61 50ZM92 42L104 33L114 45L106 54Z" fill="url(#sunset)" stroke="#251f52" stroke-width="3.2"/>
+      <path d="M13 67L30 60M42 55L37 31M75 44L87 33M107 54L114 68" fill="none" stroke="#ffe84e" stroke-width="4.6"/>
+      <path d="M10 93Q10 78 26 61C49 34 109 36 117 86Q120 100 107 101H21Q10 101 10 93Z" fill="url(#banana)" stroke="#251f52" stroke-width="4.3"/>
+      <path d="M15 96Q99 97 107 66Q118 83 113 96Q109 100 94 99H24Z" fill="url(#honey)"/>
+      <path d="M29 70Q37 58 54 55" fill="none" stroke="#fff" stroke-width="3.3"/>
+      <ellipse cx="28" cy="86" rx="2.8" ry="2.8" fill="#e49324"/>
+      <ellipse cx="43" cy="74" rx="3.1" ry="3.1" fill="#e49324"/>
+      <ellipse cx="72" cy="57" rx="2.6" ry="2.6" fill="#e49324"/>
+      <ellipse cx="84" cy="74" rx="3.3" ry="3.3" fill="#e49324"/>
+      <ellipse cx="54" cy="89" rx="2.4" ry="2.4" fill="#e49324"/>
+      <ellipse cx="98" cy="64" rx="1.9" ry="1.9" fill="#e49324"/>
+      <ellipse cx="91" cy="90" rx="2.9" ry="2.9" fill="#e49324"/>
+      <ellipse cx="102" cy="83" rx="1.9" ry="1.9" fill="#e49324"/>
+      <ellipse cx="58" cy="69" rx="1.8" ry="1.8" fill="#e49324"/>
+      <ellipse cx="68" cy="80" rx="2.3" ry="2.3" fill="#e49324"/>
+      <ellipse cx="43" cy="90" rx="1.7" ry="1.7" fill="#e49324"/>
+    </g>
+    <g transform="translate(97 113) scale(0.55)">
+      <path d="M0-12Q2-2 10 0Q2 2 0 12Q-2 2-10 0Q-2-2 0-12Z" fill="url(#honey)" stroke="#251f52" stroke-width="2.8"/>
+    </g>
+    <g transform="translate(13 25) scale(0.68)">
+      <path d="M0-12Q2-2 10 0Q2 2 0 12Q-2 2-10 0Q-2-2 0-12Z" fill="url(#honey)" stroke="#251f52" stroke-width="2.8"/>
+    </g>
+  </g>
+</svg>

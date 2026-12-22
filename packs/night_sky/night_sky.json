@@ -1,0 +1,132 @@
+{
+  "categories": {
+    "Sky": [
+      {
+        "title": "Rocket",
+        "image": "sky-rocket.svg",
+        "sound": [
+          "sky-rocket.wav"
+        ]
+      },
+      {
+        "title": "Saturn",
+        "image": "sky-saturn.svg",
+        "sound": [
+          "sky-saturn.wav"
+        ]
+      },
+      {
+        "title": "Star",
+        "image": "sky-star.svg",
+        "sound": [
+          "sky-star.wav"
+        ]
+      },
+      {
+        "title": "Moon",
+        "image": "sky-moon.svg",
+        "sound": [
+          "sky-moon.wav"
+        ]
+      },
+      {
+        "title": "Sun",
+        "image": "sky-sun.svg",
+        "sound": [
+          "sky-sun.wav"
+        ]
+      },
+      {
+        "title": "Flying Saucer",
+        "image": "sky-flying-saucer.svg",
+        "sound": [
+          "sky-flying-saucer.wav"
+        ]
+      },
+      {
+        "title": "Earth",
+        "image": "sky-earth.svg",
+        "sound": [
+          "sky-earth.wav"
+        ]
+      },
+      {
+        "title": "Alien",
+        "image": "sky-alien.svg",
+        "sound": [
+          "sky-alien.wav"
+        ]
+      },
+      {
+        "title": "Comet",
+        "image": "sky-comet.svg",
+        "sound": [
+          "sky-comet.wav"
+        ]
+      },
+      {
+        "title": "Robot",
+        "image": "sky-robot.svg",
+        "sound": [
+          "sky-robot.wav"
+        ]
+      },
+      {
+        "title": "Astronaut",
+        "image": "sky-astronaut.svg",
+        "sound": [
+          "sky-astronaut.wav"
+        ]
+      },
+      {
+        "title": "Satellite",
+        "image": "sky-satellite.svg",
+        "sound": [
+          "sky-satellite.wav"
+        ]
+      },
+      {
+        "title": "Rainbow",
+        "image": "sky-rainbow.svg",
+        "sound": [
+          "sky-rainbow.wav"
+        ]
+      },
+      {
+        "title": "Telescope",
+        "image": "sky-telescope.svg",
+        "sound": [
+          "sky-telescope.wav"
+        ]
+      },
+      {
+        "title": "Balloon",
+        "image": "sky-balloon.svg",
+        "sound": [
+          "sky-balloon.wav"
+        ]
+      },
+      {
+        "title": "Gem",
+        "image": "sky-gem.svg",
+        "sound": [
+          "sky-gem.wav"
+        ]
+      },
+      {
+        "title": "Lightning",
+        "image": "sky-lightning.svg",
+        "sound": [
+          "sky-lightning.wav"
+        ]
+      },
+      {
+        "title": "Heart",
+        "image": "sky-heart.svg",
+        "sound": [
+          "sky-heart.wav"
+        ]
+      }
+    ]
+  }
+}

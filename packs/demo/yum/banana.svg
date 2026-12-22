@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128" stroke-linecap="round" stroke-linejoin="round">
+  <title>Banana</title>
+  <defs>
+    <linearGradient id="honey" x1=".35" x2=".65" y2="1"><stop stop-color="#ffe776"/><stop offset=".58" stop-color="#ffb72d"/><stop offset="1" stop-color="#ff6924"/></linearGradient>
+    <linearGradient id="chocolate" x1=".35" x2=".65" y2="1"><stop stop-color="#b27045"/><stop offset=".58" stop-color="#955334"/><stop offset="1" stop-color="#592c44"/></linearGradient>
+    <linearGradient id="banana" x1=".35" x2=".65" y2="1"><stop stop-color="#fffba0"/><stop offset=".58" stop-color="#ffe54d"/><stop offset="1" stop-color="#ffb324"/></linearGradient>
+    <linearGradient id="lime" x1=".35" x2=".65" y2="1"><stop stop-color="#d3ff8b"/><stop offset=".58" stop-color="#95de2d"/><stop offset="1" stop-color="#2ba465"/></linearGradient>
+  </defs>
+  <g transform="translate(64 64) scale(0.96) translate(-64 -64)">
+    <path d="M8 82L16 77C54 80 87 50 88 27L83 13L97 7L104 25C126 58 89 124 30 102L16 92Z" fill="url(#banana)" stroke="#251f52" stroke-width="4.3"/>
+    <path d="M21 92Q89 105 105 33C121 75 72 127 21 92Z" fill="url(#honey)"/>
+    <path d="M87 28L83 13L97 7L104 25Q97 22 95 31Q93 26 87 28Z" fill="url(#lime)" stroke="#251f52" stroke-width="3.1"/>
+    <path d="M82 13L97 7L100 14L85 20Z" fill="url(#chocolate)" stroke="#251f52" stroke-width="3"/>
+    <path d="M7 81L16 76L20 83L15 92L8 90Z" fill="url(#chocolate)" stroke="#251f52" stroke-width="3.4"/>
+    <path d="M34 84Q67 80 83 54" fill="none" stroke="#fff" stroke-width="4.7"/>
+    <ellipse cx="88" cy="46" rx="2.5" ry="2.5" fill="#fff"/>
+    <path d="M33 94Q77 99 97 56" fill="none" stroke="#d8911b" stroke-width="2.8"/>
+    <g transform="translate(46 37) scale(0.96)">
+      <path d="M0-12Q2-2 10 0Q2 2 0 12Q-2 2-10 0Q-2-2 0-12Z" fill="url(#honey)" stroke="#251f52" stroke-width="2.8"/>
+    </g>
+    <g transform="translate(29 54) scale(0.56)">
+      <path d="M0-12Q2-2 10 0Q2 2 0 12Q-2 2-10 0Q-2-2 0-12Z" fill="url(#honey)" stroke="#251f52" stroke-width="2.8"/>
+    </g>
+    <g transform="translate(101 103) scale(0.8)">
+      <path d="M0-12Q2-2 10 0Q2 2 0 12Q-2 2-10 0Q-2-2 0-12Z" fill="url(#honey)" stroke="#251f52" stroke-width="2.8"/>
+    </g>
+  </g>
+</svg>

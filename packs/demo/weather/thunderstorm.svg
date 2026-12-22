@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128" stroke-linecap="round" stroke-linejoin="round">
+<title>Thunderstorm</title>
+<defs><linearGradient id="dusk" x1=".35" x2=".65" y2="1"><stop stop-color="#7c7aa7"/><stop offset=".58" stop-color="#4f477a"/><stop offset="1" stop-color="#272152"/></linearGradient>
+<linearGradient id="honey" x1=".35" x2=".65" y2="1"><stop stop-color="#ffe776"/><stop offset=".58" stop-color="#ffb72d"/><stop offset="1" stop-color="#ff6924"/></linearGradient>
+<linearGradient id="sky" x1=".35" x2=".65" y2="1"><stop stop-color="#efffff"/><stop offset=".58" stop-color="#89dfff"/><stop offset="1" stop-color="#42a8ed"/></linearGradient></defs>
+<g transform="translate(64 64) scale(.94) translate(-64 -64)">
+<path d="M22 74C0 73 3 38 20 37C20 17 44 10 57 21Q91-4 98 34Q117 33 115 50Q129 70 105 76L77 74Q62 86 44 74Z" fill="url(#dusk)" stroke="#251f52" stroke-width="4.1"/>
+<path d="M14 55Q12 42 28 42Q27 18 56 28Q74 9 87 31Q73 26 70 35Q47 28 40 42Q23 43 14 55" fill="#989bd6" stroke="none"/>
+<path d="M35 30Q41 25 49 28M65 24L70 22" fill="none" stroke="#fff" stroke-width="3.2"/>
+<ellipse cx="42" cy="50" rx="8" ry="7" fill="#fff5c6" stroke="none"/>
+<g transform="translate(44 50) scale(0.62)">
+<ellipse cx="0" cy="0" rx="6" ry="7.7" fill="#251f52" stroke="none"/>
+<ellipse cx="-1.6" cy="-2.7" rx="2.25" ry="2.25" fill="#fff" stroke="none"/>
+<ellipse cx="2.2" cy="2" rx="1.1" ry="1.1" fill="#8e9eff" stroke="none"/>
+</g>
+<path d="M33 42L52 48" fill="none" stroke="#251f52" stroke-width="3.7"/>
+<g transform="translate(128 0) scale(-1 1)">
+<ellipse cx="42" cy="50" rx="8" ry="7" fill="#fff5c6" stroke="none"/>
+<g transform="translate(44 50) scale(0.62)">
+<ellipse cx="0" cy="0" rx="6" ry="7.7" fill="#251f52" stroke="none"/>
+<ellipse cx="-1.6" cy="-2.7" rx="2.25" ry="2.25" fill="#fff" stroke="none"/>
+<ellipse cx="2.2" cy="2" rx="1.1" ry="1.1" fill="#8e9eff" stroke="none"/>
+</g>
+<path d="M33 42L52 48" fill="none" stroke="#251f52" stroke-width="3.7"/>
+</g>
+<path d="M57 60Q64 54 71 60" fill="none" stroke="#251f52" stroke-width="3.4"/>
+<path d="M55 66L39 94H59L53 121L89 82H69L81 66Z" fill="url(#honey)" stroke="#251f52" stroke-width="4.3"/>
+<path d="M57 69L48 88H57L65 69" fill="#fffbb3" stroke="none"/>
+<path d="M20 69L10 89L20 88L15 103L36 81L26 82L32 71Z" fill="url(#sky)" stroke="#251f52" stroke-width="3.4"/>
+<path d="M100 67L90 90L100 88L97 104L118 79L106 80L111 69Z" fill="url(#sky)" stroke="#251f52" stroke-width="3.4"/>
+<g transform="translate(111 19) scale(0.63)">
+<path d="M0-14Q2-4 11 0Q2 3 0 14Q-3 3-11 0Q-2-3 0-14Z" fill="url(#honey)" stroke="#251f52" stroke-width="3.3"/>
+</g>
+</g>
+</svg>

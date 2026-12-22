@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128" stroke-linecap="round" stroke-linejoin="round">
+<title>Rooster</title>
+<defs><linearGradient id="milk" x1=".35" x2=".65" y2="1"><stop stop-color="#fffef6"/><stop offset=".58" stop-color="#fffaf2"/><stop offset="1" stop-color="#dcccf3"/></linearGradient>
+<linearGradient id="honey" x1=".35" x2=".65" y2="1"><stop stop-color="#ffe776"/><stop offset=".58" stop-color="#ffb72d"/><stop offset="1" stop-color="#ff6924"/></linearGradient>
+<linearGradient id="sunset" x1=".35" x2=".65" y2="1"><stop stop-color="#ff9d60"/><stop offset=".58" stop-color="#ff5643"/><stop offset="1" stop-color="#b82d51"/></linearGradient></defs>
+<g transform="translate(64 64) scale(.94) translate(-64 -64)">
+<path d="M42 46C16 41 19 13 35 21C39-1 65 5 64 20C77 1 97 13 89 30Q111 30 100 47Z" fill="url(#sunset)" stroke="#251f52" stroke-width="4.3"/>
+<path d="M45 18Q49 13 55 16" fill="none" stroke="#ffffff" stroke-width="3.3"/>
+<path d="M9 86L19 77C11 54 33 33 63 33C97 33 115 53 109 77L119 86L109 90L112 100Q98 114 64 109Q31 114 16 100L19 90Z" fill="url(#milk)" stroke="#251f52" stroke-width="4.3"/>
+<path d="M63 84C36 97 52 126 67 117Q88 120 77 93Z" fill="url(#sunset)" stroke="#251f52" stroke-width="4.3"/>
+<g transform="translate(41 68) scale(0.94)">
+<ellipse cx="0" cy="0" rx="6" ry="7.7" fill="#251f52" stroke="none"/>
+<ellipse cx="-1.6" cy="-2.7" rx="2.3" ry="2.3" fill="#fff" stroke="none"/>
+<ellipse cx="2.2" cy="2" rx="1.1" ry="1.1" fill="#8e9eff" stroke="none"/>
+</g>
+<g transform="translate(87 68) scale(0.94)">
+<ellipse cx="0" cy="0" rx="6" ry="7.7" fill="#251f52" stroke="none"/>
+<ellipse cx="-1.6" cy="-2.7" rx="2.3" ry="2.3" fill="#fff" stroke="none"/>
+<ellipse cx="2.2" cy="2" rx="1.1" ry="1.1" fill="#8e9eff" stroke="none"/>
+</g>
+<ellipse cx="32" cy="82" rx="7" ry="3.6" fill="#ff887b" stroke="none"/>
+<g transform="translate(128 0) scale(-1 1)">
+<ellipse cx="32" cy="82" rx="7" ry="3.6" fill="#ff887b" stroke="none"/>
+</g>
+<path d="M44 82Q65 59 84 82Q72 95 64 96Q54 95 44 82Z" fill="url(#honey)" stroke="#251f52" stroke-width="4.3"/>
+<path d="M45 82Q64 90 83 82" fill="none" stroke="#251f52" stroke-width="2.6"/>
+<path d="M57 77L62 75" fill="none" stroke="#ffffff" stroke-width="3.3"/>
+</g>
+</svg>

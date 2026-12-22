@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128" stroke-linecap="round" stroke-linejoin="round">
+  <title>Burger</title>
+  <defs>
+    <linearGradient id="sunset" x1=".35" x2=".65" y2="1"><stop stop-color="#ff9d60"/><stop offset=".58" stop-color="#ff5643"/><stop offset="1" stop-color="#b82d51"/></linearGradient>
+    <linearGradient id="chocolate" x1=".35" x2=".65" y2="1"><stop stop-color="#b27045"/><stop offset=".58" stop-color="#955334"/><stop offset="1" stop-color="#592c44"/></linearGradient>
+    <linearGradient id="leaf" x1=".35" x2=".65" y2="1"><stop stop-color="#cdf962"/><stop offset=".58" stop-color="#70dc62"/><stop offset="1" stop-color="#179878"/></linearGradient>
+    <linearGradient id="banana" x1=".35" x2=".65" y2="1"><stop stop-color="#fffba0"/><stop offset=".58" stop-color="#ffe54d"/><stop offset="1" stop-color="#ffb324"/></linearGradient>
+    <linearGradient id="caramel" x1=".35" x2=".65" y2="1"><stop stop-color="#ffd685"/><stop offset=".58" stop-color="#ffaa42"/><stop offset="1" stop-color="#e6722f"/></linearGradient>
+  </defs>
+  <g transform="translate(64 64) scale(0.94) translate(-64 -64)">
+    <path d="M14 87H115Q118 111 95 114Q65 119 33 114Q10 111 14 87Z" fill="url(#caramel)" stroke="#251f52" stroke-width="4.3"/>
+    <path d="M12 90C1 85 8 74 21 73H108C121 74 125 90 110 95Q67 102 22 95Q13 94 12 90Z" fill="url(#chocolate)" stroke="#251f52" stroke-width="4.3"/>
+    <path d="M8 70Q63 56 118 70L112 81L93 82L78 94Q75 96 72 94L55 83L13 82Z" fill="url(#banana)" stroke="#251f52" stroke-width="3.5"/>
+    <path d="M14 62H113Q123 75 104 77Q58 80 22 77Q5 76 14 62Z" fill="url(#sunset)" stroke="#251f52" stroke-width="3.3"/>
+    <path d="M8 58Q13 44 64 50Q113 44 120 58Q127 67 115 70Q111 73 105 68Q99 64 93 70Q88 75 79 70Q74 66 66 71Q58 76 51 69Q46 65 39 70Q34 75 26 70Q21 66 16 70Q2 72 8 58Z" fill="url(#leaf)" stroke="#251f52" stroke-width="3.4"/>
+    <path d="M12 52C12 31 32 13 64 13C96 13 116 31 116 52Q119 62 107 62H21Q9 62 12 52Z" fill="url(#caramel)" stroke="#251f52" stroke-width="4.3"/>
+    <path d="M28 37L33 33M46 25L51 26M63 20L66 23M80 27L86 25M96 34L100 38M58 33L61 31" fill="none" stroke="#fff4ba" stroke-width="3.8"/>
+    <g transform="translate(42 42) scale(0.83)">
+      <ellipse cx="0" cy="0" rx="6" ry="7.7" fill="#251f52"/>
+      <ellipse cx="-1.6" cy="-2.7" rx="2.3" ry="2.3" fill="#fff"/>
+      <ellipse cx="2.2" cy="2" rx="1.1" ry="1.1" fill="#8e9eff"/>
+    </g>
+    <g transform="translate(86 42) scale(0.83)">
+      <ellipse cx="0" cy="0" rx="6" ry="7.7" fill="#251f52"/>
+      <ellipse cx="-1.6" cy="-2.7" rx="2.3" ry="2.3" fill="#fff"/>
+      <ellipse cx="2.2" cy="2" rx="1.1" ry="1.1" fill="#8e9eff"/>
+    </g>
+    <ellipse cx="33" cy="51" rx="5.53" ry="2.8440000000000003" fill="#ff7a50"/>
+    <g transform="translate(128 0) scale(-1 1)">
+      <ellipse cx="33" cy="51" rx="5.53" ry="2.8440000000000003" fill="#ff7a50"/>
+    </g>
+    <g transform="translate(64 45) scale(0.88)">
+      <path d="M-10 0Q0 7 10 0Q8 12 0 11Q-8 12-10 0Z" fill="#251f52" stroke="#251f52" stroke-width="1.7"/>
+      <path d="M-5 8Q0 3 5 8Q0 12-5 8" fill="#ff887b"/>
+    </g>
+    <path d="M24 103L31 106" fill="none" stroke="#fff" stroke-width="2.7"/>
+  </g>
+</svg>

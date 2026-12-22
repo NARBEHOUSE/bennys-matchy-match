@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128" stroke-linecap="round" stroke-linejoin="round">
+  <title>Cat</title>
+  <defs>
+    <linearGradient id="rose" x1=".35" x2=".65" y2="1"><stop stop-color="#ffc9bb"/><stop offset=".58" stop-color="#ff92a1"/><stop offset="1" stop-color="#ee547c"/></linearGradient>
+    <linearGradient id="vanilla" x1=".35" x2=".65" y2="1"><stop stop-color="#fffbe7"/><stop offset=".58" stop-color="#ffefc3"/><stop offset="1" stop-color="#f5c982"/></linearGradient>
+    <linearGradient id="caramel" x1=".35" x2=".65" y2="1"><stop stop-color="#ffd685"/><stop offset=".58" stop-color="#ffaa42"/><stop offset="1" stop-color="#e6722f"/></linearGradient>
+  </defs>
+  <g transform="translate(64 64) scale(0.91) translate(-64 -64)">
+    <path d="M17 56L13 20Q13 9 23 13L49 29Q65 25 79 29L105 13Q115 9 115 20L111 56Q128 89 98 104Q65 123 30 104Q0 89 17 56Z" fill="url(#caramel)" stroke="#251f52" stroke-width="4.3"/>
+    <path d="M24 47L21 23L42 36Q32 39 24 47Z" fill="url(#rose)" stroke="#251f52" stroke-width="2.8"/>
+    <path d="M18 61L32 67Q26 72 14 71ZM14 79L31 77Q27 84 16 86Z" fill="#c15232"/>
+    <g transform="translate(128 0) scale(-1 1)">
+      <path d="M24 47L21 23L42 36Q32 39 24 47Z" fill="url(#rose)" stroke="#251f52" stroke-width="2.8"/>
+      <path d="M18 61L32 67Q26 72 14 71ZM14 79L31 77Q27 84 16 86Z" fill="#c15232"/>
+    </g>
+    <path d="M56 30Q64 55 72 30Q64 28 56 30ZM43 34Q50 48 54 48L52 31ZM85 34Q78 48 74 48L76 31Z" fill="#c15232"/>
+    <path d="M27 98C24 80 53 72 64 77C89 70 107 88 101 98Q64 123 27 98Z" fill="url(#vanilla)"/>
+    <g transform="translate(42 63) scale(1.12)">
+      <ellipse cx="0" cy="0" rx="6" ry="7.7" fill="#251f52"/>
+      <ellipse cx="-1.6" cy="-2.7" rx="2.3" ry="2.3" fill="#fff"/>
+      <ellipse cx="2.2" cy="2" rx="1.1" ry="1.1" fill="#8e9eff"/>
+    </g>
+    <g transform="translate(86 63) scale(1.12)">
+      <ellipse cx="0" cy="0" rx="6" ry="7.7" fill="#251f52"/>
+      <ellipse cx="-1.6" cy="-2.7" rx="2.3" ry="2.3" fill="#fff"/>
+      <ellipse cx="2.2" cy="2" rx="1.1" ry="1.1" fill="#8e9eff"/>
+    </g>
+    <ellipse cx="36" cy="77" rx="6.02" ry="3.096" fill="#ff826f"/>
+    <g transform="translate(128 0) scale(-1 1)">
+      <ellipse cx="36" cy="77" rx="6.02" ry="3.096" fill="#ff826f"/>
+    </g>
+    <path d="M33 85L5 81M35 92L10 100" fill="none" stroke="#251f52" stroke-width="3.2"/>
+    <g transform="translate(128 0) scale(-1 1)">
+      <path d="M33 85L5 81M35 92L10 100" fill="none" stroke="#251f52" stroke-width="3.2"/>
+    </g>
+    <g transform="translate(64 86) scale(1.02)">
+      <path d="M0 -5V0Q-6 10 -13 2M0 0Q6 10 13 2" fill="none" stroke="#251f52" stroke-width="3"/>
+    </g>
+    <g transform="translate(64 77) scale(0.87)">
+      <path d="M-8 -2C-9 -8 9 -8 8 -2Q0 12 -8 -2Z" fill="url(#rose)" stroke="#251f52" stroke-width="2.5"/>
+      <path d="M-4 -2L-1 -3" fill="none" stroke="#fff" stroke-width="1.9"/>
+    </g>
+  </g>
+</svg>

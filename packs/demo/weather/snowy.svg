@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128" stroke-linecap="round" stroke-linejoin="round">
+<title>Snowy</title>
+<defs><linearGradient id="milk" x1=".35" x2=".65" y2="1"><stop stop-color="#fffef6"/><stop offset=".58" stop-color="#fffaf2"/><stop offset="1" stop-color="#dcccf3"/></linearGradient>
+<linearGradient id="orange" x1=".35" x2=".65" y2="1"><stop stop-color="#ffc84d"/><stop offset=".58" stop-color="#ff9038"/><stop offset="1" stop-color="#f0522e"/></linearGradient>
+<linearGradient id="sunset" x1=".35" x2=".65" y2="1"><stop stop-color="#ff9d60"/><stop offset=".58" stop-color="#ff5643"/><stop offset="1" stop-color="#b82d51"/></linearGradient>
+<linearGradient id="teal" x1=".35" x2=".65" y2="1"><stop stop-color="#89fff2"/><stop offset=".58" stop-color="#39d3c8"/><stop offset="1" stop-color="#187fb5"/></linearGradient>
+<linearGradient id="blue" x1=".35" x2=".65" y2="1"><stop stop-color="#8bdfff"/><stop offset=".58" stop-color="#438efb"/><stop offset="1" stop-color="#354cba"/></linearGradient></defs>
+<g transform="translate(64 64) scale(.94) translate(-64 -64)">
+<path d="M23 64L40 91M13 72L32 80M106 62L90 89M114 72L98 78" fill="none" stroke="#251f52" stroke-width="5.2"/>
+<ellipse cx="64" cy="92" rx="35" ry="28" fill="url(#milk)" stroke="#251f52" stroke-width="4.1"/>
+<path d="M34 96Q49 113 83 105Q89 105 95 96Q88 117 67 118Q42 119 34 96" fill="#acd8ff" stroke="none"/>
+<ellipse cx="64" cy="90" rx="4" ry="4" fill="#251f52" stroke="none"/>
+<ellipse cx="64" cy="104" rx="4" ry="4" fill="#251f52" stroke="none"/>
+<path d="M72 74Q88 96 107 83L106 67Q95 75 83 60Z" fill="url(#sunset)" stroke="#251f52" stroke-width="3.5"/>
+<path d="M99 72L100 85M107 73L114 71M108 80L116 80" fill="none" stroke="#251f52" stroke-width="3.4"/>
+<rect x="33" y="64" width="62" height="16" rx="8" fill="url(#sunset)" stroke="#251f52" stroke-width="3.6"/>
+<path d="M43 70V75M78 70V75" fill="none" stroke="#ffca66" stroke-width="3"/>
+<ellipse cx="64" cy="50" rx="31" ry="24" fill="url(#milk)" stroke="#251f52" stroke-width="4.1"/>
+<path d="M40 59Q66 76 90 57Q82 72 64 72Q44 71 40 59" fill="#bbe6f9" stroke="none"/>
+<g transform="rotate(-8 64 34)">
+<path d="M35 31Q39 4 64 11Q85 9 94 31Z" fill="url(#teal)" stroke="#251f52" stroke-width="4.1"/>
+<path d="M52 27L56 17M70 16L74 27" fill="none" stroke="#19729c" stroke-width="3.2"/>
+<rect x="30" y="27" width="68" height="12" rx="6" fill="url(#blue)" stroke="#251f52" stroke-width="3.8"/>
+<path d="M38 32L54 32" fill="none" stroke="#fff" stroke-width="2.8"/>
+<ellipse cx="76" cy="14" rx="7" ry="7" fill="url(#milk)" stroke="#251f52" stroke-width="3.4"/>
+</g>
+<g transform="translate(49 50) scale(0.62)">
+<ellipse cx="0" cy="0" rx="6" ry="7.7" fill="#251f52" stroke="none"/>
+<ellipse cx="-1.6" cy="-2.7" rx="2.25" ry="2.25" fill="#fff" stroke="none"/>
+<ellipse cx="2.2" cy="2" rx="1.1" ry="1.1" fill="#8e9eff" stroke="none"/>
+</g>
+<g transform="translate(128 0) scale(-1 1)">
+<g transform="translate(49 50) scale(0.62)">
+<ellipse cx="0" cy="0" rx="6" ry="7.7" fill="#251f52" stroke="none"/>
+<ellipse cx="-1.6" cy="-2.7" rx="2.25" ry="2.25" fill="#fff" stroke="none"/>
+<ellipse cx="2.2" cy="2" rx="1.1" ry="1.1" fill="#8e9eff" stroke="none"/>
+</g>
+</g>
+<ellipse cx="44" cy="58" rx="4.6" ry="2.2079999999999997" fill="#ff897d" stroke="none"/>
+<g transform="translate(128 0) scale(-1 1)">
+<ellipse cx="44" cy="58" rx="4.6" ry="2.2079999999999997" fill="#ff897d" stroke="none"/>
+</g>
+<path d="M60 54Q62 49 66 52L81 56L64 59Q59 59 60 54Z" fill="url(#orange)" stroke="#251f52" stroke-width="2.2"/>
+<g transform="translate(64 62) scale(0.53)">
+<path d="M-8 0Q0 10 8 0" fill="none" stroke="#251f52" stroke-width="3.2"/>
+</g>
+<g transform="translate(15 35) scale(0.81)">
+<g transform="rotate(0)">
+<path d="M-12 0H12M-9 3L-6 0L-9-3M9 3L6 0L9-3" fill="none" stroke="#251f52" stroke-width="3.4"/>
+</g>
+<g transform="rotate(60)">
+<path d="M-12 0H12M-9 3L-6 0L-9-3M9 3L6 0L9-3" fill="none" stroke="#251f52" stroke-width="3.4"/>
+</g>
+<g transform="rotate(120)">
+<path d="M-12 0H12M-9 3L-6 0L-9-3M9 3L6 0L9-3" fill="none" stroke="#251f52" stroke-width="3.4"/>
+</g>
+<g transform="rotate(0)">
+<path d="M-12 0H12" fill="none" stroke="#eeffff" stroke-width="1.7"/>
+</g>
+<g transform="rotate(60)">
+<path d="M-12 0H12" fill="none" stroke="#eeffff" stroke-width="1.7"/>
+</g>
+<g transform="rotate(120)">
+<path d="M-12 0H12" fill="none" stroke="#eeffff" stroke-width="1.7"/>
+</g>
+</g>
+<g transform="translate(110 26) scale(0.78)">
+<g transform="rotate(0)">
+<path d="M-12 0H12M-9 3L-6 0L-9-3M9 3L6 0L9-3" fill="none" stroke="#251f52" stroke-width="3.4"/>
+</g>
+<g transform="rotate(60)">
+<path d="M-12 0H12M-9 3L-6 0L-9-3M9 3L6 0L9-3" fill="none" stroke="#251f52" stroke-width="3.4"/>
+</g>
+<g transform="rotate(120)">
+<path d="M-12 0H12M-9 3L-6 0L-9-3M9 3L6 0L9-3" fill="none" stroke="#251f52" stroke-width="3.4"/>
+</g>
+<g transform="rotate(0)">
+<path d="M-12 0H12" fill="none" stroke="#eeffff" stroke-width="1.7"/>
+</g>
+<g transform="rotate(60)">
+<path d="M-12 0H12" fill="none" stroke="#eeffff" stroke-width="1.7"/>
+</g>
+<g transform="rotate(120)">
+<path d="M-12 0H12" fill="none" stroke="#eeffff" stroke-width="1.7"/>
+</g>
+</g>
+<g transform="translate(15 103) scale(0.74)">
+<g transform="rotate(0)">
+<path d="M-12 0H12M-9 3L-6 0L-9-3M9 3L6 0L9-3" fill="none" stroke="#251f52" stroke-width="3.4"/>
+</g>
+<g transform="rotate(60)">
+<path d="M-12 0H12M-9 3L-6 0L-9-3M9 3L6 0L9-3" fill="none" stroke="#251f52" stroke-width="3.4"/>
+</g>
+<g transform="rotate(120)">
+<path d="M-12 0H12M-9 3L-6 0L-9-3M9 3L6 0L9-3" fill="none" stroke="#251f52" stroke-width="3.4"/>
+</g>
+<g transform="rotate(0)">
+<path d="M-12 0H12" fill="none" stroke="#eeffff" stroke-width="1.7"/>
+</g>
+<g transform="rotate(60)">
+<path d="M-12 0H12" fill="none" stroke="#eeffff" stroke-width="1.7"/>
+</g>
+<g transform="rotate(120)">
+<path d="M-12 0H12" fill="none" stroke="#eeffff" stroke-width="1.7"/>
+</g>
+</g>
+<g transform="translate(110 103) scale(0.68)">
+<g transform="rotate(0)">
+<path d="M-12 0H12M-9 3L-6 0L-9-3M9 3L6 0L9-3" fill="none" stroke="#251f52" stroke-width="3.4"/>
+</g>
+<g transform="rotate(60)">
+<path d="M-12 0H12M-9 3L-6 0L-9-3M9 3L6 0L9-3" fill="none" stroke="#251f52" stroke-width="3.4"/>
+</g>
+<g transform="rotate(120)">
+<path d="M-12 0H12M-9 3L-6 0L-9-3M9 3L6 0L9-3" fill="none" stroke="#251f52" stroke-width="3.4"/>
+</g>
+<g transform="rotate(0)">
+<path d="M-12 0H12" fill="none" stroke="#eeffff" stroke-width="1.7"/>
+</g>
+<g transform="rotate(60)">
+<path d="M-12 0H12" fill="none" stroke="#eeffff" stroke-width="1.7"/>
+</g>
+<g transform="rotate(120)">
+<path d="M-12 0H12" fill="none" stroke="#eeffff" stroke-width="1.7"/>
+</g>
+</g>
+</g>
+</svg>

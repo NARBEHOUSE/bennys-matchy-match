@@ -1,0 +1,864 @@
+{
+  "categories": {
+    "Farm Animals": [
+      {
+        "image": "packs/demo/farmanimals/cow.svg",
+        "emoji": "",
+        "sound": [
+          "cow1.wav",
+          "cow2.wav"
+        ],
+        "title": "Cow",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/farmanimals/duck.svg",
+        "emoji": "",
+        "sound": [
+          "duck1.wav",
+          "duck2.wav"
+        ],
+        "title": "Duck",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/farmanimals/pig.svg",
+        "emoji": "",
+        "sound": [
+          "pig1.wav",
+          "pig2.wav"
+        ],
+        "title": "Pig",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/farmanimals/sheep.svg",
+        "emoji": "",
+        "sound": [
+          "sheep1.wav",
+          "sheep2.wav"
+        ],
+        "title": "Sheep",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/farmanimals/horse.svg",
+        "emoji": "",
+        "sound": [
+          "horse1.wav",
+          "horse2.wav"
+        ],
+        "title": "Horse",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/farmanimals/rooster.svg",
+        "emoji": "",
+        "sound": [
+          "rooster1.wav",
+          "rooster2.wav"
+        ],
+        "title": "Rooster",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/farmanimals/goat.svg",
+        "emoji": "",
+        "sound": [
+          "goat1.wav"
+        ],
+        "title": "Goat",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/farmanimals/turkey.svg",
+        "emoji": "",
+        "sound": [
+          "turkey1.wav"
+        ],
+        "title": "Turkey",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/farmanimals/rabbit.svg",
+        "emoji": "",
+        "sound": [
+          "rabbit1.wav"
+        ],
+        "title": "Rabbit",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/farmanimals/llama.svg",
+        "emoji": "",
+        "sound": [
+          "llama1.wav"
+        ],
+        "title": "Llama",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/farmanimals/dog.svg",
+        "emoji": "",
+        "sound": [
+          "dog1.wav"
+        ],
+        "title": "Dog",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/farmanimals/cat.svg",
+        "emoji": "",
+        "sound": [
+          "cat1.wav"
+        ],
+        "title": "Cat",
+        "altTitle": "",
+        "ttsText": ""
+      }
+    ],
+    "Vehicles": [
+      {
+        "image": "packs/demo/vehicles/car.svg",
+        "emoji": "",
+        "sound": [
+          "car1.wav"
+        ],
+        "title": "Car",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/vehicles/bus.svg",
+        "emoji": "",
+        "sound": [
+          "bus1.wav"
+        ],
+        "title": "Bus",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/vehicles/train.svg",
+        "emoji": "",
+        "sound": [
+          "train1.wav"
+        ],
+        "title": "Train",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/vehicles/boat.svg",
+        "emoji": "",
+        "sound": [
+          "boat1.wav"
+        ],
+        "title": "Boat",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/vehicles/aeroplane.svg",
+        "emoji": "",
+        "sound": [
+          "aeroplane1.wav"
+        ],
+        "title": "Aeroplane",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/vehicles/rocket.svg",
+        "emoji": "",
+        "sound": [
+          "rocket1.wav"
+        ],
+        "title": "Rocket",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/vehicles/bike.svg",
+        "emoji": "",
+        "sound": [
+          "bike1.wav"
+        ],
+        "title": "Bike",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/vehicles/tractor.svg",
+        "emoji": "",
+        "sound": [
+          "tractor1.wav"
+        ],
+        "title": "Tractor",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/vehicles/helicopter.svg",
+        "emoji": "",
+        "sound": [
+          "helicopter1.wav"
+        ],
+        "title": "Helicopter",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/vehicles/fireengine.svg",
+        "emoji": "",
+        "sound": [
+          "fireengine1.wav"
+        ],
+        "title": "Fire Engine",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/vehicles/motorcycle.svg",
+        "emoji": "",
+        "sound": [
+          "motorcycle1.wav"
+        ],
+        "title": "Motorcycle",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/vehicles/submarine.svg",
+        "emoji": "",
+        "sound": [
+          "submarine1.wav"
+        ],
+        "title": "Submarine",
+        "altTitle": "",
+        "ttsText": ""
+      }
+    ],
+    "Yum": [
+      {
+        "image": "packs/demo/yum/pizza.svg",
+        "emoji": "",
+        "sound": [
+          "pizza1.wav"
+        ],
+        "title": "Pizza",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/yum/icecream.svg",
+        "emoji": "",
+        "sound": [
+          "ice_cream1.wav"
+        ],
+        "title": "Ice Cream",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/yum/apple.svg",
+        "emoji": "",
+        "sound": [
+          "apple1.wav"
+        ],
+        "title": "Apple",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/yum/banana.svg",
+        "emoji": "",
+        "sound": [
+          "banana1.wav"
+        ],
+        "title": "Banana",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/yum/strawberry.svg",
+        "emoji": "",
+        "sound": [
+          "strawberry1.wav"
+        ],
+        "title": "Strawberry",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/yum/watermelon.svg",
+        "emoji": "",
+        "sound": [
+          "watermelon1.wav"
+        ],
+        "title": "Watermelon",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/yum/popcorn.svg",
+        "emoji": "",
+        "sound": [
+          "popcorn1.wav"
+        ],
+        "title": "Popcorn",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/yum/cookie.svg",
+        "emoji": "",
+        "sound": [
+          "cookie1.wav"
+        ],
+        "title": "Cookie",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/yum/donut.svg",
+        "emoji": "",
+        "sound": [
+          "donut1.wav"
+        ],
+        "title": "Donut",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/yum/burger.svg",
+        "emoji": "",
+        "sound": [
+          "burger1.wav"
+        ],
+        "title": "Burger",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/yum/taco.svg",
+        "emoji": "",
+        "sound": [
+          "taco1.wav"
+        ],
+        "title": "Taco",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/yum/carrot.svg",
+        "emoji": "",
+        "sound": [
+          "carrot1.wav"
+        ],
+        "title": "Carrot",
+        "altTitle": "",
+        "ttsText": ""
+      }
+    ],
+    "Weather": [
+      {
+        "image": "packs/demo/weather/sunny.svg",
+        "emoji": "",
+        "sound": [
+          "sunny1.wav"
+        ],
+        "title": "Sunny",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/weather/rainy.svg",
+        "emoji": "",
+        "sound": [
+          "rainy1.wav"
+        ],
+        "title": "Rainy",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/weather/cloudy.svg",
+        "emoji": "",
+        "sound": [
+          "cloudy1.wav"
+        ],
+        "title": "Cloudy",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/weather/snowy.svg",
+        "emoji": "",
+        "sound": [
+          "snowy1.wav"
+        ],
+        "title": "Snowy",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/weather/windy.svg",
+        "emoji": "",
+        "sound": [
+          "windy1.wav"
+        ],
+        "title": "Windy",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/weather/thunderstorm.svg",
+        "emoji": "",
+        "sound": [
+          "thunderstorm1.wav"
+        ],
+        "title": "Thunderstorm",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/weather/rainbow.svg",
+        "emoji": "",
+        "sound": [
+          "rainbow1.wav"
+        ],
+        "title": "Rainbow",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/weather/foggy.svg",
+        "emoji": "",
+        "sound": [
+          "foggy1.wav"
+        ],
+        "title": "Foggy",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/weather/hail.svg",
+        "emoji": "",
+        "sound": [
+          "hail1.wav"
+        ],
+        "title": "Hail",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/weather/tornado.svg",
+        "emoji": "",
+        "sound": [
+          "tornado1.wav"
+        ],
+        "title": "Tornado",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/weather/hot.svg",
+        "emoji": "",
+        "sound": [
+          "hot1.wav"
+        ],
+        "title": "Hot",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/weather/cold.svg",
+        "emoji": "",
+        "sound": [
+          "cold1.wav"
+        ],
+        "title": "Cold",
+        "altTitle": "",
+        "ttsText": ""
+      }
+    ],
+    "Zoo": [
+      {
+        "image": "packs/demo/zoo/lion.svg",
+        "emoji": "",
+        "sound": [
+          "lion1.wav"
+        ],
+        "title": "Lion",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/zoo/elephant.svg",
+        "emoji": "",
+        "sound": [
+          "elephant1.wav"
+        ],
+        "title": "Elephant",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/zoo/monkey.svg",
+        "emoji": "",
+        "sound": [
+          "monkey1.wav"
+        ],
+        "title": "Monkey",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/zoo/giraffe.svg",
+        "emoji": "",
+        "sound": [
+          "giraffe1.wav"
+        ],
+        "title": "Giraffe",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/zoo/zebra.svg",
+        "emoji": "",
+        "sound": [
+          "zebra1.wav"
+        ],
+        "title": "Zebra",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/zoo/tiger.svg",
+        "emoji": "",
+        "sound": [
+          "tiger1.wav"
+        ],
+        "title": "Tiger",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/zoo/penguin.svg",
+        "emoji": "",
+        "sound": [
+          "penguin1.wav"
+        ],
+        "title": "Penguin",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/zoo/frog.svg",
+        "emoji": "",
+        "sound": [
+          "frog1.wav"
+        ],
+        "title": "Frog",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/zoo/snake.svg",
+        "emoji": "",
+        "sound": [
+          "snake1.wav"
+        ],
+        "title": "Snake",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/zoo/bear.svg",
+        "emoji": "",
+        "sound": [
+          "bear1.wav"
+        ],
+        "title": "Bear",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/zoo/panda.svg",
+        "emoji": "",
+        "sound": [
+          "panda1.wav"
+        ],
+        "title": "Panda",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/zoo/owl.svg",
+        "emoji": "",
+        "sound": [
+          "owl1.wav"
+        ],
+        "title": "Owl",
+        "altTitle": "",
+        "ttsText": ""
+      }
+    ],
+    "Big Feelings": [
+      {
+        "image": "packs/demo/feelings/happy.svg",
+        "emoji": "",
+        "sound": [
+          "packs/demo/feelings/happy1.wav"
+        ],
+        "title": "Happy",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/feelings/sad.svg",
+        "emoji": "",
+        "sound": [
+          "packs/demo/feelings/sad1.wav"
+        ],
+        "title": "Sad",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/feelings/silly.svg",
+        "emoji": "",
+        "sound": [
+          "packs/demo/feelings/silly1.wav"
+        ],
+        "title": "Silly",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/feelings/sleepy.svg",
+        "emoji": "",
+        "sound": [
+          "packs/demo/feelings/sleepy1.wav"
+        ],
+        "title": "Sleepy",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/feelings/excited.svg",
+        "emoji": "",
+        "sound": [
+          "packs/demo/feelings/excited1.wav"
+        ],
+        "title": "Excited",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/feelings/cross.svg",
+        "emoji": "",
+        "sound": [
+          "packs/demo/feelings/cross1.wav"
+        ],
+        "title": "Cross",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/feelings/surprised.svg",
+        "emoji": "",
+        "sound": [
+          "packs/demo/feelings/surprised1.wav"
+        ],
+        "title": "Surprised",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/feelings/cool.svg",
+        "emoji": "",
+        "sound": [
+          "packs/demo/feelings/cool1.wav"
+        ],
+        "title": "Cool",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/feelings/love.svg",
+        "emoji": "",
+        "sound": [
+          "packs/demo/feelings/love1.wav"
+        ],
+        "title": "Love",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/feelings/worried.svg",
+        "emoji": "",
+        "sound": [
+          "packs/demo/feelings/worried1.wav"
+        ],
+        "title": "Worried",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/feelings/proud.svg",
+        "emoji": "",
+        "sound": [
+          "packs/demo/feelings/proud1.wav"
+        ],
+        "title": "Proud",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/feelings/thinking.svg",
+        "emoji": "",
+        "sound": [
+          "packs/demo/feelings/thinking1.wav"
+        ],
+        "title": "Thinking",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/feelings/yummy.svg",
+        "emoji": "",
+        "sound": [
+          "packs/demo/feelings/yummy1.wav"
+        ],
+        "title": "Yummy",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/feelings/yucky.svg",
+        "emoji": "",
+        "sound": [
+          "packs/demo/feelings/yucky1.wav"
+        ],
+        "title": "Yucky",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/feelings/shy.svg",
+        "emoji": "",
+        "sound": [
+          "packs/demo/feelings/shy1.wav"
+        ],
+        "title": "Shy",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/feelings/brave.svg",
+        "emoji": "",
+        "sound": [
+          "packs/demo/feelings/brave1.wav"
+        ],
+        "title": "Brave",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/feelings/calm.svg",
+        "emoji": "",
+        "sound": [
+          "packs/demo/feelings/calm1.wav"
+        ],
+        "title": "Calm",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/feelings/poorly.svg",
+        "emoji": "",
+        "sound": [
+          "packs/demo/feelings/poorly1.wav"
+        ],
+        "title": "Poorly",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/feelings/laughing.svg",
+        "emoji": "",
+        "sound": [
+          "packs/demo/feelings/laughing1.wav"
+        ],
+        "title": "Laughing",
+        "altTitle": "",
+        "ttsText": ""
+      },
+      {
+        "image": "packs/demo/feelings/quiet.svg",
+        "emoji": "",
+        "sound": [
+          "packs/demo/feelings/quiet1.wav"
+        ],
+        "title": "Quiet",
+        "altTitle": "",
+        "ttsText": ""
+      }
+    ]
+  },
+  "shownsound": {
+    "version": 1,
+    "categories": {
+      "Farm Animals": {
+        "palette": "Bright",
+        "spinMs": 3800
+      },
+      "Vehicles": {
+        "palette": "Candy",
+        "spinMs": 3800
+      },
+      "Yum": {
+        "palette": "Warm",
+        "spinMs": 3800
+      },
+      "Weather": {
+        "palette": [
+          "#ffcf54",
+          "#78c9f7",
+          "#acb6e5",
+          "#87e4e4",
+          "#89e8b8",
+          "#978acb",
+          "#f6b8de",
+          "#acd2eb",
+          "#85c8fa",
+          "#b8a4ee",
+          "#ffad7d",
+          "#98edfa"
+        ],
+        "spinMs": 3800
+      },
+      "Zoo": {
+        "palette": "Forest",
+        "spinMs": 3800
+      },
+      "Big Feelings": {
+        "palette": "Pastel",
+        "spinMs": 3800
+      }
+    }
+  }
+}

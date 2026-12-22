@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128" stroke-linecap="round" stroke-linejoin="round">
+<title>Apple</title>
+<defs><linearGradient id="chocolate" x1=".35" x2=".65" y2="1"><stop stop-color="#b27045"/><stop offset=".58" stop-color="#955334"/><stop offset="1" stop-color="#592c44"/></linearGradient>
+<linearGradient id="sunset" x1=".35" x2=".65" y2="1"><stop stop-color="#ff9d60"/><stop offset=".58" stop-color="#ff5643"/><stop offset="1" stop-color="#b82d51"/></linearGradient>
+<linearGradient id="leaf" x1=".35" x2=".65" y2="1"><stop stop-color="#cdf962"/><stop offset=".58" stop-color="#70dc62"/><stop offset="1" stop-color="#179878"/></linearGradient></defs>
+<g transform="translate(64 64) scale(.94) translate(-64 -64)">
+<path d="M63 44Q74 18 113 16Q106 48 75 50Z" fill="url(#leaf)" stroke="#251f52" stroke-width="4.3"/>
+<path d="M72 43L99 25" fill="none" stroke="#258b62" stroke-width="2.7"/>
+<path d="M59 50Q65 27 45 16L54 10Q73 24 68 50Z" fill="url(#chocolate)" stroke="#251f52" stroke-width="3.3"/>
+<path d="M64 44C35 24 1 47 15 85Q30 126 64 113Q98 126 113 85C127 47 93 24 64 44Z" fill="url(#sunset)" stroke="#251f52" stroke-width="4.3"/>
+<path d="M51 45Q64 52 77 45" fill="none" stroke="#251f52" stroke-width="3"/>
+<path d="M24 69Q25 54 39 51" fill="none" stroke="#ffffff" stroke-width="3.3"/>
+<ellipse cx="24" cy="78" rx="2.5" ry="2.5" fill="#fffef6" stroke="none"/>
+<g transform="translate(44 74) scale(0.9)">
+<ellipse cx="0" cy="0" rx="6" ry="7.7" fill="#251f52" stroke="none"/>
+<ellipse cx="-1.6" cy="-2.7" rx="2.3" ry="2.3" fill="#fff" stroke="none"/>
+<ellipse cx="2.2" cy="2" rx="1.1" ry="1.1" fill="#8e9eff" stroke="none"/>
+</g>
+<g transform="translate(84 74) scale(0.9)">
+<ellipse cx="0" cy="0" rx="6" ry="7.7" fill="#251f52" stroke="none"/>
+<ellipse cx="-1.6" cy="-2.7" rx="2.3" ry="2.3" fill="#fff" stroke="none"/>
+<ellipse cx="2.2" cy="2" rx="1.1" ry="1.1" fill="#8e9eff" stroke="none"/>
+</g>
+<g transform="translate(64 86) scale(0.96)">
+<path d="M-10 0Q0 7 10 0Q8 12 0 11Q-8 12-10 0Z" fill="#251f52" stroke="#251f52" stroke-width="1.7"/>
+<path d="M-5 8Q0 3 5 8Q0 12-5 8" fill="#ff887b" stroke="none"/>
+</g>
+<ellipse cx="35" cy="88" rx="7" ry="3.6" fill="#ff9978" stroke="none"/>
+<g transform="translate(128 0) scale(-1 1)">
+<ellipse cx="35" cy="88" rx="7" ry="3.6" fill="#ff9978" stroke="none"/>
+</g>
+</g>
+</svg>

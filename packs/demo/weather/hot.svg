@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128" stroke-linecap="round" stroke-linejoin="round">
+<title>Hot</title>
+<defs><linearGradient id="milk" x1=".35" x2=".65" y2="1"><stop stop-color="#fffef6"/><stop offset=".58" stop-color="#fffaf2"/><stop offset="1" stop-color="#dcccf3"/></linearGradient>
+<linearGradient id="honey" x1=".35" x2=".65" y2="1"><stop stop-color="#ffe776"/><stop offset=".58" stop-color="#ffb72d"/><stop offset="1" stop-color="#ff6924"/></linearGradient>
+<linearGradient id="sunset" x1=".35" x2=".65" y2="1"><stop stop-color="#ff9d60"/><stop offset=".58" stop-color="#ff5643"/><stop offset="1" stop-color="#b82d51"/></linearGradient>
+<linearGradient id="sky" x1=".35" x2=".65" y2="1"><stop stop-color="#efffff"/><stop offset=".58" stop-color="#89dfff"/><stop offset="1" stop-color="#42a8ed"/></linearGradient></defs>
+<g transform="translate(64 64) scale(.94) translate(-64 -64)">
+<g transform="rotate(4 45 67)">
+<path d="M40 37L45 28L50 37Z" fill="url(#honey)" stroke="#251f52" stroke-width="2.8"/>
+</g>
+<g transform="rotate(34 45 67)">
+<path d="M40 37L45 28L50 37Z" fill="url(#honey)" stroke="#251f52" stroke-width="2.8"/>
+</g>
+<g transform="rotate(64 45 67)">
+<path d="M40 37L45 28L50 37Z" fill="url(#honey)" stroke="#251f52" stroke-width="2.8"/>
+</g>
+<g transform="rotate(94 45 67)">
+<path d="M40 37L45 28L50 37Z" fill="url(#honey)" stroke="#251f52" stroke-width="2.8"/>
+</g>
+<g transform="rotate(124 45 67)">
+<path d="M40 37L45 28L50 37Z" fill="url(#honey)" stroke="#251f52" stroke-width="2.8"/>
+</g>
+<g transform="rotate(154 45 67)">
+<path d="M40 37L45 28L50 37Z" fill="url(#honey)" stroke="#251f52" stroke-width="2.8"/>
+</g>
+<g transform="rotate(184 45 67)">
+<path d="M40 37L45 28L50 37Z" fill="url(#honey)" stroke="#251f52" stroke-width="2.8"/>
+</g>
+<g transform="rotate(214 45 67)">
+<path d="M40 37L45 28L50 37Z" fill="url(#honey)" stroke="#251f52" stroke-width="2.8"/>
+</g>
+<g transform="rotate(244 45 67)">
+<path d="M40 37L45 28L50 37Z" fill="url(#honey)" stroke="#251f52" stroke-width="2.8"/>
+</g>
+<g transform="rotate(274 45 67)">
+<path d="M40 37L45 28L50 37Z" fill="url(#honey)" stroke="#251f52" stroke-width="2.8"/>
+</g>
+<g transform="rotate(304 45 67)">
+<path d="M40 37L45 28L50 37Z" fill="url(#honey)" stroke="#251f52" stroke-width="2.8"/>
+</g>
+<g transform="rotate(334 45 67)">
+<path d="M40 37L45 28L50 37Z" fill="url(#honey)" stroke="#251f52" stroke-width="2.8"/>
+</g>
+<ellipse cx="45" cy="67" rx="28" ry="28" fill="url(#honey)" stroke="#251f52" stroke-width="3.8"/>
+<path d="M24 60Q27 45 48 44Q60 46 64 57Q35 49 24 60" fill="#fff4a2" stroke="none"/>
+<path d="M28 64L36 67L28 69M58 62L51 66L59 68" fill="none" stroke="#251f52" stroke-width="3.5"/>
+<path d="M39 77Q45 70 51 77V84Q45 92 39 84Z" fill="#8b3462" stroke="#251f52" stroke-width="2.7"/>
+<path d="M41 82Q46 77 49 82V85Q44 89 41 84" fill="#ff8a8c" stroke="none"/>
+<path d="M25 48Q15 63 25 63Q35 63 25 48Z" fill="url(#sky)" stroke="#251f52" stroke-width="2.6"/>
+<path d="M81 73V25C81 6 108 6 108 25V74A24 24 0 1 1 81 73Z" fill="url(#milk)" stroke="#251f52" stroke-width="4.1"/>
+<path d="M89 81V35Q95 26 100 35V81A15 15 0 1 1 89 81Z" fill="url(#sunset)" stroke="#251f52" stroke-width="2.8"/>
+<path d="M101 28H108M102 43H108M102 58H108" fill="none" stroke="#251f52" stroke-width="2.9"/>
+<path d="M85 95Q85 89 90 89" fill="none" stroke="#fff" stroke-width="3.2"/>
+<path d="M20 31C13 24 30 18 23 11M45 22Q38 18 48 7M66 30C59 23 76 16 69 9" fill="none" stroke="#bf3155" stroke-width="4"/>
+</g>
+</svg>

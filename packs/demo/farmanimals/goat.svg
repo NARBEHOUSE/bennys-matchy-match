@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128" stroke-linecap="round" stroke-linejoin="round">
+  <title>Goat</title>
+  <defs>
+    <linearGradient id="milk" x1=".35" x2=".65" y2="1"><stop stop-color="#fffef6"/><stop offset=".58" stop-color="#fffaf2"/><stop offset="1" stop-color="#dcccf3"/></linearGradient>
+    <linearGradient id="cream" x1=".35" x2=".65" y2="1"><stop stop-color="#fff6ce"/><stop offset=".58" stop-color="#ffe194"/><stop offset="1" stop-color="#eab563"/></linearGradient>
+    <linearGradient id="chocolate" x1=".35" x2=".65" y2="1"><stop stop-color="#b27045"/><stop offset=".58" stop-color="#955334"/><stop offset="1" stop-color="#592c44"/></linearGradient>
+    <linearGradient id="vanilla" x1=".35" x2=".65" y2="1"><stop stop-color="#fffbe7"/><stop offset=".58" stop-color="#ffefc3"/><stop offset="1" stop-color="#f5c982"/></linearGradient>
+    <linearGradient id="linen" x1=".35" x2=".65" y2="1"><stop stop-color="#fffaf1"/><stop offset=".58" stop-color="#ffe5ce"/><stop offset="1" stop-color="#caa1a6"/></linearGradient>
+    <linearGradient id="fawn" x1=".35" x2=".65" y2="1"><stop stop-color="#ffdfa0"/><stop offset=".58" stop-color="#f4b87a"/><stop offset="1" stop-color="#c57755"/></linearGradient>
+  </defs>
+  <g transform="translate(64 64) scale(0.93) translate(-64 -64)">
+    <path d="M36 43Q21 20 39 5Q39 17 55 30L46 48Z" fill="url(#cream)" stroke="#251f52" stroke-width="4.3"/>
+    <path d="M33 21L40 16M33 30L45 24" fill="none" stroke="#bf8055" stroke-width="2.8"/>
+    <path d="M39 51Q29 39 5 45Q10 74 35 67Z" fill="url(#fawn)" stroke="#251f52" stroke-width="4.3"/>
+    <path d="M30 58Q23 51 12 51Q19 64 30 61Z" fill="#f07d85"/>
+    <g transform="translate(128 0) scale(-1 1)">
+      <path d="M36 43Q21 20 39 5Q39 17 55 30L46 48Z" fill="url(#cream)" stroke="#251f52" stroke-width="4.3"/>
+      <path d="M33 21L40 16M33 30L45 24" fill="none" stroke="#bf8055" stroke-width="2.8"/>
+      <path d="M39 51Q29 39 5 45Q10 74 35 67Z" fill="url(#fawn)" stroke="#251f52" stroke-width="4.3"/>
+      <path d="M30 58Q23 51 12 51Q19 64 30 61Z" fill="#f07d85"/>
+    </g>
+    <path d="M48 95Q49 114 59 119L61 111Q67 121 74 122Q71 111 82 96Z" fill="url(#linen)" stroke="#251f52" stroke-width="4.3"/>
+    <path d="M23 65Q22 30 64 29Q106 30 105 65Q103 92 83 96Q65 118 45 96Q25 92 23 65Z" fill="url(#milk)" stroke="#251f52" stroke-width="4.3"/>
+    <path d="M25.3 60Q27 40 47 34Q54 36 52 49Q47 74 28 76Q24 69 25.3 60Z" fill="url(#fawn)"/>
+    <path d="M35 49Q39 46 44 47" fill="none" stroke="#251f52" stroke-width="3"/>
+    <g transform="translate(128 0) scale(-1 1)">
+      <path d="M25.3 60Q27 40 47 34Q54 36 52 49Q47 74 28 76Q24 69 25.3 60Z" fill="url(#fawn)"/>
+      <path d="M35 49Q39 46 44 47" fill="none" stroke="#251f52" stroke-width="3"/>
+    </g>
+    <path d="M43 34Q49 23 63 27L60 18Q79 21 81 36Q70 32 66 40Q57 33 43 34Z" fill="url(#milk)" stroke="#251f52" stroke-width="3.5"/>
+    <g transform="translate(42 61) scale(0.97)">
+      <ellipse cx="0" cy="0" rx="6" ry="7.7" fill="#251f52"/>
+      <ellipse cx="-1.6" cy="-2.7" rx="2.3" ry="2.3" fill="#fff"/>
+      <ellipse cx="2.2" cy="2" rx="1.1" ry="1.1" fill="#8e9eff"/>
+    </g>
+    <g transform="translate(86 61) scale(0.97)">
+      <ellipse cx="0" cy="0" rx="6" ry="7.7" fill="#251f52"/>
+      <ellipse cx="-1.6" cy="-2.7" rx="2.3" ry="2.3" fill="#fff"/>
+      <ellipse cx="2.2" cy="2" rx="1.1" ry="1.1" fill="#8e9eff"/>
+    </g>
+    <ellipse cx="37" cy="75" rx="7" ry="3.6" fill="#ff887b"/>
+    <g transform="translate(128 0) scale(-1 1)">
+      <ellipse cx="37" cy="75" rx="7" ry="3.6" fill="#ff887b"/>
+    </g>
+    <ellipse cx="64" cy="86" rx="23" ry="17" fill="url(#vanilla)" stroke="#251f52" stroke-width="3.6"/>
+    <g transform="translate(64 90) scale(0.87)">
+      <path d="M0 -5V0Q-6 10 -13 2M0 0Q6 10 13 2" fill="none" stroke="#251f52" stroke-width="3"/>
+    </g>
+    <g transform="translate(64 82) scale(1)">
+      <path d="M-8 -2C-9 -8 9 -8 8 -2Q0 12 -8 -2Z" fill="url(#chocolate)" stroke="#251f52" stroke-width="2.5"/>
+      <path d="M-4 -2L-1 -3" fill="none" stroke="#fff" stroke-width="1.9"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128" stroke-linecap="round" stroke-linejoin="round">
+<title>Motorcycle</title>
+<defs><linearGradient id="milk" x1=".35" x2=".65" y2="1"><stop stop-color="#fffef6"/><stop offset=".58" stop-color="#fffaf2"/><stop offset="1" stop-color="#dcccf3"/></linearGradient>
+<linearGradient id="dusk" x1=".35" x2=".65" y2="1"><stop stop-color="#7c7aa7"/><stop offset=".58" stop-color="#4f477a"/><stop offset="1" stop-color="#272152"/></linearGradient>
+<linearGradient id="honey" x1=".35" x2=".65" y2="1"><stop stop-color="#ffe776"/><stop offset=".58" stop-color="#ffb72d"/><stop offset="1" stop-color="#ff6924"/></linearGradient>
+<linearGradient id="orange" x1=".35" x2=".65" y2="1"><stop stop-color="#ffc84d"/><stop offset=".58" stop-color="#ff9038"/><stop offset="1" stop-color="#f0522e"/></linearGradient>
+<linearGradient id="gray" x1=".35" x2=".65" y2="1"><stop stop-color="#c8dffc"/><stop offset=".58" stop-color="#96b1e9"/><stop offset="1" stop-color="#6a71b8"/></linearGradient>
+<linearGradient id="sky" x1=".35" x2=".65" y2="1"><stop stop-color="#efffff"/><stop offset=".58" stop-color="#89dfff"/><stop offset="1" stop-color="#42a8ed"/></linearGradient>
+<linearGradient id="teal" x1=".35" x2=".65" y2="1"><stop stop-color="#89fff2"/><stop offset=".58" stop-color="#39d3c8"/><stop offset="1" stop-color="#187fb5"/></linearGradient></defs>
+<g transform="translate(64 64) scale(.94) translate(-64 -64)">
+<g transform="translate(27 88) scale(1.3571428571428572)">
+<ellipse cx="0" cy="0" rx="15" ry="15" fill="#251f52" stroke="none"/>
+<ellipse cx="0" cy="0" rx="10" ry="10" fill="#51547a" stroke="none"/>
+<ellipse cx="0" cy="0" rx="7" ry="7" fill="#a7dbff" stroke="none"/>
+<ellipse cx="0" cy="0" rx="3" ry="3" fill="#251f52" stroke="none"/>
+<path d="M-7-7L-4-9" fill="none" stroke="#fff" stroke-width="2"/>
+</g>
+<g transform="translate(100 88) scale(1.3571428571428572)">
+<ellipse cx="0" cy="0" rx="15" ry="15" fill="#251f52" stroke="none"/>
+<ellipse cx="0" cy="0" rx="10" ry="10" fill="#51547a" stroke="none"/>
+<ellipse cx="0" cy="0" rx="7" ry="7" fill="#a7dbff" stroke="none"/>
+<ellipse cx="0" cy="0" rx="3" ry="3" fill="#251f52" stroke="none"/>
+<path d="M-7-7L-4-9" fill="none" stroke="#fff" stroke-width="2"/>
+</g>
+<path d="M29 89L51 61L79 61L61 90L27 88" fill="none" stroke="#251f52" stroke-width="6.7"/>
+<path d="M30 88L51 61L79 61L61 90L27 88" fill="none" stroke="#ffb739" stroke-width="2.6"/>
+<path d="M12 57L13 43Q15 38 24 42L42 51L51 52L41 67Q28 57 12 57Z" fill="url(#orange)" stroke="#251f52" stroke-width="3.7"/>
+<path d="M28 43L51 48L61 48V58L41 57Z" fill="url(#dusk)" stroke="#251f52" stroke-width="3.5"/>
+<path d="M48 54Q59 32 81 39L89 52L71 73Q54 76 48 54Z" fill="url(#teal)" stroke="#251f52" stroke-width="4.1"/>
+<path d="M54 53Q64 39 78 43L81 49Q62 46 54 53" fill="#cafff7" stroke="none"/>
+<path d="M86 54L100 88" fill="none" stroke="#251f52" stroke-width="9"/>
+<path d="M86 54L100 88" fill="none" stroke="#ffc347" stroke-width="3.4"/>
+<path d="M78 69Q91 52 115 66L119 74Q103 67 83 78Z" fill="url(#teal)" stroke="#251f52" stroke-width="3.8"/>
+<path d="M64 63L84 58L75 87L58 93L43 85Z" fill="url(#gray)" stroke="#251f52" stroke-width="3.7"/>
+<path d="M60 72L72 70M58 79L70 77" fill="none" stroke="#251f52" stroke-width="3.1"/>
+<rect x="9" y="76" width="45" height="11" rx="5" fill="url(#milk)" stroke="#251f52" stroke-width="3.6"/>
+<path d="M63 54L75 50L69 57L75 55L61 68L65 60H59Z" fill="url(#honey)" stroke="#251f52" stroke-width="2.4"/>
+<path d="M69 21H79L89 51M80 25L90 15" fill="none" stroke="#251f52" stroke-width="5.4"/>
+<ellipse cx="91" cy="16" rx="8" ry="5" fill="url(#sky)" stroke="#251f52" stroke-width="3.3"/>
+<rect x="83" y="35" width="19" height="18" rx="6" fill="url(#honey)" stroke="#251f52" stroke-width="3.6"/>
+<path d="M89 40L93 40" fill="none" stroke="#fff" stroke-width="2.5"/>
+<path d="M108 36L116 32M109 44H119M108 52L115 56" fill="none" stroke="#ed6547" stroke-width="3.6"/>
+<path d="M11 30L41 35M25 22L52 28" fill="none" stroke="#251f52" stroke-width="3.9"/>
+</g>
+</svg>

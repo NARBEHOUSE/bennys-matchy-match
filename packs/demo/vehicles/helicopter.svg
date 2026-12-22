@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128" stroke-linecap="round" stroke-linejoin="round">
+<title>Helicopter</title>
+<defs><linearGradient id="milk" x1=".35" x2=".65" y2="1"><stop stop-color="#fffef6"/><stop offset=".58" stop-color="#fffaf2"/><stop offset="1" stop-color="#dcccf3"/></linearGradient>
+<linearGradient id="dusk" x1=".35" x2=".65" y2="1"><stop stop-color="#7c7aa7"/><stop offset=".58" stop-color="#4f477a"/><stop offset="1" stop-color="#272152"/></linearGradient>
+<linearGradient id="cream" x1=".35" x2=".65" y2="1"><stop stop-color="#fff6ce"/><stop offset=".58" stop-color="#ffe194"/><stop offset="1" stop-color="#eab563"/></linearGradient>
+<linearGradient id="honey" x1=".35" x2=".65" y2="1"><stop stop-color="#ffe776"/><stop offset=".58" stop-color="#ffb72d"/><stop offset="1" stop-color="#ff6924"/></linearGradient>
+<linearGradient id="sunset" x1=".35" x2=".65" y2="1"><stop stop-color="#ff9d60"/><stop offset=".58" stop-color="#ff5643"/><stop offset="1" stop-color="#b82d51"/></linearGradient>
+<linearGradient id="sky" x1=".35" x2=".65" y2="1"><stop stop-color="#efffff"/><stop offset=".58" stop-color="#89dfff"/><stop offset="1" stop-color="#42a8ed"/></linearGradient>
+<linearGradient id="teal" x1=".35" x2=".65" y2="1"><stop stop-color="#89fff2"/><stop offset=".58" stop-color="#39d3c8"/><stop offset="1" stop-color="#187fb5"/></linearGradient></defs>
+<g transform="translate(64 64) scale(.94) translate(-64 -64)">
+<rect x="67" y="18" width="8" height="28" rx="3" fill="url(#dusk)" stroke="#251f52" stroke-width="3.5"/>
+<rect x="22" y="14" width="97" height="9" rx="4.5" fill="url(#milk)" stroke="#251f52" stroke-width="3.7"/>
+<path d="M35 17V20M106 17V20" fill="none" stroke="#eb5f45" stroke-width="2.7"/>
+<rect x="54" y="32" width="35" height="21" rx="7" fill="url(#honey)" stroke="#251f52" stroke-width="3.2"/>
+<path d="M58 88L51 104M91 88L95 104M39 106H104Q111 106 115 100" fill="none" stroke="#251f52" stroke-width="6"/>
+<path d="M41 105H104Q111 105 114 100" fill="none" stroke="#b0d4ff" stroke-width="2.6"/>
+<path d="M52 58L26 48L23 35H11L12 63L50 81Z" fill="url(#sunset)" stroke="#251f52" stroke-width="4.1"/>
+<path d="M25 52L41 58V71L23 63Z" fill="url(#honey)" stroke="#251f52" stroke-width="3.2"/>
+<path d="M43 64Q45 40 74 40Q103 38 114 60Q130 92 95 94H64Q41 90 43 64Z" fill="url(#sunset)" stroke="#251f52" stroke-width="4.1"/>
+<path d="M80 44Q106 41 116 67H86Q80 66 80 61Z" fill="url(#sky)" stroke="#251f52" stroke-width="3.6"/>
+<path d="M87 56L93 50M96 60L102 54" fill="none" stroke="#fff" stroke-width="3.2"/>
+<rect x="53" y="49" width="18" height="18" rx="4" fill="url(#sky)" stroke="#251f52" stroke-width="3.4"/>
+<path d="M57 56l4-4" fill="none" stroke="#fff" stroke-width="3.2"/>
+<path d="M78 73V87M56 80H68" fill="none" stroke="#251f52" stroke-width="3.8"/>
+<ellipse cx="105" cy="80" rx="5" ry="5" fill="url(#cream)" stroke="#251f52" stroke-width="2.5"/>
+<ellipse cx="18" cy="52" rx="8" ry="8" fill="url(#teal)" stroke="#251f52" stroke-width="3.4"/>
+<path d="M8 40L27 63M28 42L8 61" fill="none" stroke="#251f52" stroke-width="5.4"/>
+<ellipse cx="18" cy="52" rx="4.4" ry="4.4" fill="url(#honey)" stroke="#251f52" stroke-width="2.4"/>
+<g transform="translate(114 33) scale(0.57)">
+<path d="M0-14Q2-4 11 0Q2 3 0 14Q-3 3-11 0Q-2-3 0-14Z" fill="url(#honey)" stroke="#251f52" stroke-width="3.3"/>
+</g>
+</g>
+</svg>

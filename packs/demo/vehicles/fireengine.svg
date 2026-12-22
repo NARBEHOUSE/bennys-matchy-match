@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128" stroke-linecap="round" stroke-linejoin="round">
+<title>Fire Engine</title>
+<defs><linearGradient id="milk" x1=".35" x2=".65" y2="1"><stop stop-color="#fffef6"/><stop offset=".58" stop-color="#fffaf2"/><stop offset="1" stop-color="#dcccf3"/></linearGradient>
+<linearGradient id="cream" x1=".35" x2=".65" y2="1"><stop stop-color="#fff6ce"/><stop offset=".58" stop-color="#ffe194"/><stop offset="1" stop-color="#eab563"/></linearGradient>
+<linearGradient id="honey" x1=".35" x2=".65" y2="1"><stop stop-color="#ffe776"/><stop offset=".58" stop-color="#ffb72d"/><stop offset="1" stop-color="#ff6924"/></linearGradient>
+<linearGradient id="sunset" x1=".35" x2=".65" y2="1"><stop stop-color="#ff9d60"/><stop offset=".58" stop-color="#ff5643"/><stop offset="1" stop-color="#b82d51"/></linearGradient>
+<linearGradient id="sky" x1=".35" x2=".65" y2="1"><stop stop-color="#efffff"/><stop offset=".58" stop-color="#89dfff"/><stop offset="1" stop-color="#42a8ed"/></linearGradient>
+<linearGradient id="blue" x1=".35" x2=".65" y2="1"><stop stop-color="#8bdfff"/><stop offset=".58" stop-color="#438efb"/><stop offset="1" stop-color="#354cba"/></linearGradient></defs>
+<g transform="translate(64 64) scale(.94) translate(-64 -64)">
+<rect x="12" y="50" width="68" height="46" rx="6" fill="url(#sunset)" stroke="#251f52" stroke-width="4.1"/>
+<path d="M74 43H101Q108 43 111 56L119 78V96H73Z" fill="url(#sunset)" stroke="#251f52" stroke-width="4.1"/>
+<path d="M81 52H101L109 69H81Z" fill="url(#sky)" stroke="#251f52" stroke-width="3.6"/>
+<path d="M86 62L92 56M94 62L97 59" fill="none" stroke="#fff" stroke-width="3.2"/>
+<rect x="77" y="34" width="23" height="10" rx="5" fill="url(#blue)" stroke="#251f52" stroke-width="3.2"/>
+<path d="M70 26L76 30M88 19V26M100 29L105 23" fill="none" stroke="#ff8124" stroke-width="3.9"/>
+<rect x="8" y="80" width="111" height="16" rx="4" fill="url(#sunset)" stroke="#251f52" stroke-width="4.1"/>
+<path d="M12 85H116" fill="none" stroke="#ffde7d" stroke-width="3.7"/>
+<rect x="51" y="56" width="17" height="22" rx="3" fill="url(#honey)" stroke="#251f52" stroke-width="3.2"/>
+<path d="M56 63H63M56 71H63" fill="none" stroke="#251f52" stroke-width="2.7"/>
+<rect x="110" y="73" width="9" height="9" rx="2" fill="url(#cream)" stroke="#251f52" stroke-width="2.6"/>
+<ellipse cx="30" cy="68" rx="13.5" ry="13.5" fill="url(#milk)" stroke="#251f52" stroke-width="3.3"/>
+<ellipse cx="30" cy="68" rx="7.5" ry="7.5" fill="url(#sunset)" stroke="#251f52" stroke-width="3"/>
+<ellipse cx="30" cy="68" rx="3" ry="3" fill="#251f52" stroke="none"/>
+<g transform="rotate(-14 37 40)">
+<rect x="8" y="29" width="61" height="16" rx="3" fill="url(#milk)" stroke="#251f52" stroke-width="3.7"/>
+<rect x="15" y="33" width="7" height="8" rx="1.5" fill="url(#sky)" stroke="#251f52" stroke-width="2"/>
+<rect x="27" y="33" width="7" height="8" rx="1.5" fill="url(#sky)" stroke="#251f52" stroke-width="2"/>
+<rect x="39" y="33" width="7" height="8" rx="1.5" fill="url(#sky)" stroke="#251f52" stroke-width="2"/>
+<rect x="51" y="33" width="7" height="8" rx="1.5" fill="url(#sky)" stroke="#251f52" stroke-width="2"/>
+</g>
+<g transform="translate(29 96) scale(1)">
+<ellipse cx="0" cy="0" rx="15" ry="15" fill="#251f52" stroke="none"/>
+<ellipse cx="0" cy="0" rx="10" ry="10" fill="#51547a" stroke="none"/>
+<ellipse cx="0" cy="0" rx="7" ry="7" fill="#a7dbff" stroke="none"/>
+<ellipse cx="0" cy="0" rx="3" ry="3" fill="#251f52" stroke="none"/>
+<path d="M-7-7L-4-9" fill="none" stroke="#fff" stroke-width="2"/>
+</g>
+<g transform="translate(93 96) scale(1)">
+<ellipse cx="0" cy="0" rx="15" ry="15" fill="#251f52" stroke="none"/>
+<ellipse cx="0" cy="0" rx="10" ry="10" fill="#51547a" stroke="none"/>
+<ellipse cx="0" cy="0" rx="7" ry="7" fill="#a7dbff" stroke="none"/>
+<ellipse cx="0" cy="0" rx="3" ry="3" fill="#251f52" stroke="none"/>
+<path d="M-7-7L-4-9" fill="none" stroke="#fff" stroke-width="2"/>
+</g>
+</g>
+</svg>

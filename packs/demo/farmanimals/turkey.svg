@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128" stroke-linecap="round" stroke-linejoin="round">
+  <title>Turkey</title>
+  <defs>
+    <linearGradient id="honey" x1=".35" x2=".65" y2="1"><stop stop-color="#ffe776"/><stop offset=".58" stop-color="#ffb72d"/><stop offset="1" stop-color="#ff6924"/></linearGradient>
+    <linearGradient id="sunset" x1=".35" x2=".65" y2="1"><stop stop-color="#ff9d60"/><stop offset=".58" stop-color="#ff5643"/><stop offset="1" stop-color="#b82d51"/></linearGradient>
+    <linearGradient id="chocolate" x1=".35" x2=".65" y2="1"><stop stop-color="#b27045"/><stop offset=".58" stop-color="#955334"/><stop offset="1" stop-color="#592c44"/></linearGradient>
+    <linearGradient id="cocoa" x1=".35" x2=".65" y2="1"><stop stop-color="#f2b271"/><stop offset=".58" stop-color="#d98847"/><stop offset="1" stop-color="#a05039"/></linearGradient>
+    <linearGradient id="sky" x1=".35" x2=".65" y2="1"><stop stop-color="#bef7ff"/><stop offset=".58" stop-color="#71d1fb"/><stop offset="1" stop-color="#5b82ed"/></linearGradient>
+    <linearGradient id="pumpkin" x1=".35" x2=".65" y2="1"><stop stop-color="#ffc25f"/><stop offset=".58" stop-color="#ff7c36"/><stop offset="1" stop-color="#c64236"/></linearGradient>
+    <linearGradient id="chestnut" x1=".35" x2=".65" y2="1"><stop stop-color="#dc8460"/><stop offset=".58" stop-color="#a64f43"/><stop offset="1" stop-color="#74304a"/></linearGradient>
+  </defs>
+  <g transform="translate(64 64) scale(0.93) translate(-64 -64)">
+    <g transform="rotate(66 64 72)">
+      <path d="M64 82C57 68 35 17 58 7Q64 4 70 7C93 17 71 68 64 82Z" fill="url(#chestnut)" stroke="#251f52" stroke-width="3.6"/>
+      <path d="M52 22Q64 27 76 22L76 30Q64 36 52 30Z" fill="#ffe592"/>
+      <path d="M64 39V58" fill="none" stroke="#ffb06e" stroke-width="2.6"/>
+    </g>
+    <g transform="rotate(-66 64 72)">
+      <path d="M64 82C57 68 35 17 58 7Q64 4 70 7C93 17 71 68 64 82Z" fill="url(#chestnut)" stroke="#251f52" stroke-width="3.6"/>
+      <path d="M52 22Q64 27 76 22L76 30Q64 36 52 30Z" fill="#ffe592"/>
+      <path d="M64 39V58" fill="none" stroke="#ffb06e" stroke-width="2.6"/>
+    </g>
+    <g transform="rotate(44 64 72)">
+      <path d="M64 82C57 68 35 17 58 7Q64 4 70 7C93 17 71 68 64 82Z" fill="url(#pumpkin)" stroke="#251f52" stroke-width="3.6"/>
+      <path d="M52 22Q64 27 76 22L76 30Q64 36 52 30Z" fill="#ffe592"/>
+      <path d="M64 39V58" fill="none" stroke="#ffb06e" stroke-width="2.6"/>
+    </g>
+    <g transform="rotate(-44 64 72)">
+      <path d="M64 82C57 68 35 17 58 7Q64 4 70 7C93 17 71 68 64 82Z" fill="url(#pumpkin)" stroke="#251f52" stroke-width="3.6"/>
+      <path d="M52 22Q64 27 76 22L76 30Q64 36 52 30Z" fill="#ffe592"/>
+      <path d="M64 39V58" fill="none" stroke="#ffb06e" stroke-width="2.6"/>
+    </g>
+    <g transform="rotate(22 64 72)">
+      <path d="M64 82C57 68 35 17 58 7Q64 4 70 7C93 17 71 68 64 82Z" fill="url(#chestnut)" stroke="#251f52" stroke-width="3.6"/>
+      <path d="M52 22Q64 27 76 22L76 30Q64 36 52 30Z" fill="#ffe592"/>
+      <path d="M64 39V58" fill="none" stroke="#ffb06e" stroke-width="2.6"/>
+    </g>
+    <g transform="rotate(-22 64 72)">
+      <path d="M64 82C57 68 35 17 58 7Q64 4 70 7C93 17 71 68 64 82Z" fill="url(#chestnut)" stroke="#251f52" stroke-width="3.6"/>
+      <path d="M52 22Q64 27 76 22L76 30Q64 36 52 30Z" fill="#ffe592"/>
+      <path d="M64 39V58" fill="none" stroke="#ffb06e" stroke-width="2.6"/>
+    </g>
+    <g transform="rotate(0 64 72)">
+      <path d="M64 82C57 68 35 17 58 7Q64 4 70 7C93 17 71 68 64 82Z" fill="url(#pumpkin)" stroke="#251f52" stroke-width="3.6"/>
+      <path d="M52 22Q64 27 76 22L76 30Q64 36 52 30Z" fill="#ffe592"/>
+      <path d="M64 39V58" fill="none" stroke="#ffb06e" stroke-width="2.6"/>
+    </g>
+    <path d="M50 102L49 113M40 117L49 113L56 118M78 102L79 113M88 117L79 113L72 118" fill="none" stroke="#251f52" stroke-width="7"/>
+    <path d="M50 102L49 113M40 117L49 113L56 118M78 102L79 113M88 117L79 113L72 118" fill="none" stroke="#ffae23" stroke-width="3.1"/>
+    <ellipse cx="64" cy="84" rx="43" ry="26" fill="url(#chocolate)" stroke="#251f52" stroke-width="4.1"/>
+    <path d="M38 65Q18 62 9 87Q14 89 19 86Q15 94 18 97Q24 98 28 94Q26 100 32 102Q42 97 47 78Z" fill="url(#cocoa)" stroke="#251f52" stroke-width="3.5"/>
+    <g transform="translate(128 0) scale(-1 1)">
+      <path d="M38 65Q18 62 9 87Q14 89 19 86Q15 94 18 97Q24 98 28 94Q26 100 32 102Q42 97 47 78Z" fill="url(#cocoa)" stroke="#251f52" stroke-width="3.5"/>
+    </g>
+    <path d="M55 76C25 76 24 34 64 34C100 34 105 69 78 77Q87 84 82 90Q77 96 71 89Q67 101 59 95Q56 93 56 89Q47 96 45 86Q44 80 55 76Z" fill="url(#sky)" stroke="#251f52" stroke-width="4"/>
+    <path d="M58 36C46 25 58 18 64 28C76 13 86 27 69 37Q63 39 58 36Z" fill="url(#sunset)" stroke="#251f52" stroke-width="3"/>
+    <g transform="translate(48 55) scale(0.85)">
+      <ellipse cx="0" cy="0" rx="6" ry="7.7" fill="#251f52"/>
+      <ellipse cx="-1.6" cy="-2.7" rx="2.3" ry="2.3" fill="#fff"/>
+      <ellipse cx="2.2" cy="2" rx="1.1" ry="1.1" fill="#8e9eff"/>
+    </g>
+    <g transform="translate(80 55) scale(0.85)">
+      <ellipse cx="0" cy="0" rx="6" ry="7.7" fill="#251f52"/>
+      <ellipse cx="-1.6" cy="-2.7" rx="2.3" ry="2.3" fill="#fff"/>
+      <ellipse cx="2.2" cy="2" rx="1.1" ry="1.1" fill="#8e9eff"/>
+    </g>
+    <ellipse cx="45" cy="65" rx="5.6000000000000005" ry="2.8800000000000003" fill="#ff887b"/>
+    <g transform="translate(128 0) scale(-1 1)">
+      <ellipse cx="45" cy="65" rx="5.6000000000000005" ry="2.8800000000000003" fill="#ff887b"/>
+    </g>
+    <path d="M63 68Q74 69 76 80C78 89 66 90 66 80Q66 75 63 74Z" fill="url(#sunset)" stroke="#251f52" stroke-width="3"/>
+    <path d="M52 65Q63 56 76 65L65 76Q64 77 62 75Z" fill="url(#honey)" stroke="#251f52" stroke-width="3.6"/>
+    <path d="M59 65L63 64" fill="none" stroke="#fff" stroke-width="2"/>
+  </g>
+</svg>

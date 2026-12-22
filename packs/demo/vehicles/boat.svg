@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128" stroke-linecap="round" stroke-linejoin="round">
+<title>Boat</title>
+<defs><linearGradient id="milk" x1=".35" x2=".65" y2="1"><stop stop-color="#fffef6"/><stop offset=".58" stop-color="#fffaf2"/><stop offset="1" stop-color="#dcccf3"/></linearGradient>
+<linearGradient id="honey" x1=".35" x2=".65" y2="1"><stop stop-color="#ffe776"/><stop offset=".58" stop-color="#ffb72d"/><stop offset="1" stop-color="#ff6924"/></linearGradient>
+<linearGradient id="sunset" x1=".35" x2=".65" y2="1"><stop stop-color="#ff9d60"/><stop offset=".58" stop-color="#ff5643"/><stop offset="1" stop-color="#b82d51"/></linearGradient>
+<linearGradient id="sky" x1=".35" x2=".65" y2="1"><stop stop-color="#efffff"/><stop offset=".58" stop-color="#89dfff"/><stop offset="1" stop-color="#42a8ed"/></linearGradient></defs>
+<g transform="translate(64 64) scale(.94) translate(-64 -64)">
+<path d="M64 12V87" fill="none" stroke="#251f52" stroke-width="5"/>
+<path d="M64 13L90 20L64 29Z" fill="url(#sunset)" stroke="#251f52" stroke-width="3.6"/>
+<path d="M57 17V73H11Q44 36 57 17Z" fill="url(#milk)" stroke="#251f52" stroke-width="4.3"/>
+<path d="M54 36L54 50L29 57L40 43" fill="#ff775e" stroke="none"/>
+<path d="M72 32L113 73H72Z" fill="url(#sky)" stroke="#251f52" stroke-width="4.3"/>
+<path d="M79 50L80 63" fill="none" stroke="#fffef6" stroke-width="3"/>
+<path d="M7 81H121L99 110H33Z" fill="url(#sunset)" stroke="#251f52" stroke-width="4.3"/>
+<path d="M17 88H111" fill="none" stroke="#ffdc73" stroke-width="4"/>
+<ellipse cx="39" cy="98" rx="4" ry="4" fill="#251f52" stroke="none"/>
+<g transform="translate(128 0) scale(-1 1)">
+<ellipse cx="39" cy="98" rx="4" ry="4" fill="#251f52" stroke="none"/>
+</g>
+<ellipse cx="64" cy="98" rx="4" ry="4" fill="#251f52" stroke="none"/>
+<path d="M10 110Q20 119 31 109Q41 119 52 109Q63 119 74 109Q85 119 96 109Q107 119 118 109" fill="none" stroke="#167ac4" stroke-width="6"/>
+<g transform="translate(28 25) scale(0.72)">
+<path d="M0-12Q2-2 10 0Q2 2 0 12Q-2 2-10 0Q-2-2 0-12Z" fill="url(#honey)" stroke="#251f52" stroke-width="2.8"/>
+</g>
+</g>
+</svg>

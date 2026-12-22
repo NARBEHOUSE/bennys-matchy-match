@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128" stroke-linecap="round" stroke-linejoin="round">
+  <title>Carrot</title>
+  <defs>
+    <linearGradient id="honey" x1=".35" x2=".65" y2="1"><stop stop-color="#ffe776"/><stop offset=".58" stop-color="#ffb72d"/><stop offset="1" stop-color="#ff6924"/></linearGradient>
+    <linearGradient id="leaf" x1=".35" x2=".65" y2="1"><stop stop-color="#cdf962"/><stop offset=".58" stop-color="#70dc62"/><stop offset="1" stop-color="#179878"/></linearGradient>
+    <linearGradient id="orange" x1=".35" x2=".65" y2="1"><stop stop-color="#ffce4c"/><stop offset=".58" stop-color="#ff9227"/><stop offset="1" stop-color="#f15328"/></linearGradient>
+  </defs>
+  <g transform="translate(64 64) scale(0.93) translate(-64 -64)">
+    <path d="M76 57C55 46 53 9 64 9Q76 5 81 33C82 14 96 -1 105 9Q113 17 95 34Q121 19 122 33Q126 48 89 55Z" fill="url(#leaf)" stroke="#251f52" stroke-width="4.3"/>
+    <path d="M75 46L68 24M82 45L98 19M89 45L110 37" fill="none" stroke="#2a905c" stroke-width="3"/>
+    <path d="M11 108Q29 41 55 34Q78 25 94 50Q115 85 22 118Q7 124 11 108Z" fill="url(#orange)" stroke="#251f52" stroke-width="4.3"/>
+    <path d="M39 48L48 55M23 83L33 88M74 91L68 84M46 106L42 98" fill="none" stroke="#d75628" stroke-width="3.8"/>
+    <path d="M30 74Q32 65 38 59" fill="none" stroke="#fff" stroke-width="3.3"/>
+    <ellipse cx="27" cy="81" rx="1.9" ry="1.9" fill="#fffef6"/>
+    <g transform="rotate(-8 61 66)">
+      <g transform="translate(48 68) scale(0.8)">
+        <ellipse cx="0" cy="0" rx="6" ry="7.7" fill="#251f52"/>
+        <ellipse cx="-1.6" cy="-2.7" rx="2.3" ry="2.3" fill="#fff"/>
+        <ellipse cx="2.2" cy="2" rx="1.1" ry="1.1" fill="#8e9eff"/>
+      </g>
+      <g transform="translate(79 60) scale(0.8)">
+        <ellipse cx="0" cy="0" rx="6" ry="7.7" fill="#251f52"/>
+        <ellipse cx="-1.6" cy="-2.7" rx="2.3" ry="2.3" fill="#fff"/>
+        <ellipse cx="2.2" cy="2" rx="1.1" ry="1.1" fill="#8e9eff"/>
+      </g>
+      <ellipse cx="44" cy="78" rx="5.8" ry="3" fill="#ff887b"/>
+      <ellipse cx="84" cy="70" rx="5.8" ry="3" fill="#ff887b"/>
+      <g transform="rotate(-10 64 72)">
+        <g transform="translate(64 72) scale(0.8)">
+          <path d="M-10 0Q0 7 10 0Q8 12 0 11Q-8 12-10 0Z" fill="#251f52" stroke="#251f52" stroke-width="1.7"/>
+          <path d="M-5 8Q0 3 5 8Q0 12-5 8" fill="#ff887b"/>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(26 23) scale(0.84)">
+      <path d="M0-12Q2-2 10 0Q2 2 0 12Q-2 2-10 0Q-2-2 0-12Z" fill="url(#honey)" stroke="#251f52" stroke-width="2.8"/>
+    </g>
+    <g transform="translate(103 96) scale(0.65)">
+      <path d="M0-12Q2-2 10 0Q2 2 0 12Q-2 2-10 0Q-2-2 0-12Z" fill="url(#honey)" stroke="#251f52" stroke-width="2.8"/>
+    </g>
+  </g>
+</svg>

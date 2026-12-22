@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128" stroke-linecap="round" stroke-linejoin="round">
+  <title>Donut</title>
+  <defs>
+    <linearGradient id="honey" x1=".35" x2=".65" y2="1"><stop stop-color="#ffe776"/><stop offset=".58" stop-color="#ffb72d"/><stop offset="1" stop-color="#ff6924"/></linearGradient>
+    <linearGradient id="cocoa" x1=".35" x2=".65" y2="1"><stop stop-color="#f2b271"/><stop offset=".58" stop-color="#d98847"/><stop offset="1" stop-color="#a05039"/></linearGradient>
+    <linearGradient id="jam" x1=".35" x2=".65" y2="1"><stop stop-color="#ffd5ea"/><stop offset=".58" stop-color="#ff8ccb"/><stop offset="1" stop-color="#ea4a9a"/></linearGradient>
+    <linearGradient id="caramel" x1=".35" x2=".65" y2="1"><stop stop-color="#ffd685"/><stop offset=".58" stop-color="#ffaa42"/><stop offset="1" stop-color="#e6722f"/></linearGradient>
+  </defs>
+  <g transform="translate(64 64) scale(0.94) translate(-64 -64)">
+    <g transform="rotate(-16 64 64)">
+      <clipPath id="ring"><path clip-rule="evenodd" d="M0 0H128V128H0Z M51 53Q64 46 77 53Q73 60 64 60Q54 60 51 53Z"/></clipPath>
+      <g clip-path="url(#ring)">
+        <path d="M9 60C11 33 34 18 64 18Q117 18 119 62V74C112 136 17 134 9 76Z" fill="url(#caramel)" stroke="#251f52" stroke-width="4.3"/>
+        <path d="M11 70C-1 35 31 12 64 12C95 12 127 34 117 68Q114 75 107 72Q102 85 93 79Q93 98 82 98Q76 98 74 91Q72 85 65 91Q52 99 47 86Q43 82 39 89Q32 97 26 87L23 76Q13 81 11 70Z" fill="url(#jam)" stroke="#251f52" stroke-width="4"/>
+        <ellipse cx="64" cy="51" rx="18" ry="13" fill="url(#cocoa)" stroke="#251f52" stroke-width="3.4"/>
+        <path d="M48 52Q65 41 80 52Q77 62 64 62Q52 62 48 52Z" fill="#251f52"/>
+        <path d="M18 56Q21 38 40 31" fill="none" stroke="#fff" stroke-width="4"/>
+        <ellipse cx="47" cy="25" rx="2" ry="2" fill="#fff"/>
+        <path d="M34 44L40 49M68 24L75 29M96 62L103 56M62 80L69 77" fill="none" stroke="#fff8c1" stroke-width="4.8"/>
+        <path d="M32 70L38 65M87 40L91 35M97 48L104 49M60 31L57 26" fill="none" stroke="#45e4db" stroke-width="4.8"/>
+        <path d="M44 77L49 73M82 70L87 76M29 58L36 59" fill="none" stroke="#953bbb" stroke-width="4.4"/>
+        <ellipse cx="55" cy="72" rx="2.5" ry="2.5" fill="#fffef6"/>
+        <ellipse cx="108" cy="62" rx="2.5" ry="2.5" fill="#fffef6"/>
+        <ellipse cx="92" cy="53" rx="2.4" ry="2.4" fill="#ffdf5a"/>
+        <ellipse cx="49" cy="38" rx="2.1" ry="2.1" fill="#fffef6"/>
+      </g>
+    </g>
+    <g transform="translate(18 22) scale(0.85)">
+      <path d="M0-12Q2-2 10 0Q2 2 0 12Q-2 2-10 0Q-2-2 0-12Z" fill="url(#honey)" stroke="#251f52" stroke-width="2.8"/>
+    </g>
+    <g transform="translate(116 104) scale(0.61)">
+      <path d="M0-12Q2-2 10 0Q2 2 0 12Q-2 2-10 0Q-2-2 0-12Z" fill="url(#honey)" stroke="#251f52" stroke-width="2.8"/>
+    </g>
+  </g>
+</svg>

@@ -279,10 +279,22 @@
         </div>
     </div>
 
-    <script src="editor_new.js"></script>
+    <script src="editor_new.js?v=2026.12.22.1"></script>
     <script src="/bennyshub/shared/tutorial-modal.js"></script>
     <script>
         document.addEventListener('DOMContentLoaded', () => {
+        // On this offline editor page, keep the newsletter optional. The
+        // shared tutorial normally fetches its external script on first load.
+        const loadNewsletter = BennyTutorial.loadEmailScript.bind(BennyTutorial);
+        BennyTutorial.loadEmailScript = () => {
+            const host = document.getElementById('a567a843-7bc0-405f-ba40-df503d479211');
+            if (!host) return;
+            const button = document.createElement('button');
+            button.className = 'btn';
+            button.textContent = 'Load subscription form (online)';
+            button.onclick = () => { button.remove(); loadNewsletter(); };
+            host.append(button);
+        };
             BennyTutorial.init({
                 title: "Benny’s Matchy Match Game Editor",
                 videoUrl: "https://youtu.be/ZEQum6gdVL4",

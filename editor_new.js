@@ -291,6 +291,7 @@ async function loadManifest() {
         const getFilename = (path) => path.split('/').pop().toLowerCase();
         
         localReg.forEach(p => {
+            if (typeof p !== 'string' || !localStorage.getItem('matchy_pack_' + p)) return;
             const localBase = getFilename(p);
             const existingIndex = packList.findIndex(sp => getFilename(sp) === localBase);
             
@@ -309,7 +310,7 @@ async function loadManifest() {
     
     // 3. Load Initial Pack
     const lastPack = localStorage.getItem('matchy_last_pack');
-    if (lastPack) {
+    if (lastPack && (packList.includes(lastPack) || localStorage.getItem('matchy_pack_' + lastPack))) {
          // If we have a saved session, load it (searching both registry and direct file existence is handled in loadPack)
          await loadPack(lastPack);
     } else {
@@ -405,7 +406,6 @@ async function loadDiscoveredPack(packInfo) {
         if (selectedFolderName.toLowerCase() === 'packs') {
             packPath = `packs/${path}`;
         } else {
-            // The selected folder is a pack subfolder (e.g., "adult_cartoons")
             // Construct path as: packs/folder_name/path
             packPath = `packs/${selectedFolderName}/${path}`;
         }
@@ -639,8 +639,6 @@ function handlePackNameChange(val) {
 function getPackTitle(filename) {
     if (!filename) return "None";
     if (filename === "assetManifest.json") return "Default Game";
-    // "packs/adult_cartoons/adult_cartoons.json" -> "Adult Cartoons"
-    // "packs/adult_cartoons.json" -> "Adult Cartoons" (legacy)
     const parts = filename.split('/');
     let base = parts[parts.length - 1].replace('.json', '');
     if (base.startsWith('packs_')) {
@@ -652,8 +650,6 @@ function getPackTitle(filename) {
 // Get the pack's subfolder name (for assets)
 function getPackFolderName(filename) {
     if (!filename) return null;
-    // "packs/adult_cartoons/adult_cartoons.json" -> "adult_cartoons"
-    // "packs/adult_cartoons.json" -> "adult_cartoons" (derive from filename)
     const parts = filename.split('/');
     if (parts.length >= 3) {
         // New structure: packs/subfolder/file.json
@@ -675,23 +671,9 @@ function getPackAssetPath(filename) {
 }
 
 // Convert category name to folder name for file organization
-// "The Simpsons" -> "simpsons", "Aqua Teen Hunger Force" -> "athf"
 function categoryToFolderName(catName) {
     if (!catName || catName === 'Unassigned') return '';
     
-    // Special mappings for known categories
-    const mappings = {
-        'The Simpsons': 'simpsons',
-        'Aqua Teen Hunger Force': 'athf',
-        'Family Guy': 'familyguy',
-        'South Park': 'southpark',
-        'Futurama': 'futurama',
-        'Jen Hamilton': 'jenhamilton'
-    };
-    
-    if (mappings[catName]) return mappings[catName];
-    
-    // Default: lowercase, remove spaces and special chars
     return catName.toLowerCase().replace(/[^a-z0-9]/g, '');
 }
 
@@ -772,36 +754,35 @@ async function refreshAssets() {
     showToast("Assets refreshed and auto-matched!");
 }
 
+const gameAssets = [];
+function gameAsset(file) {
+    if (file.startsWith('packs/')) return file;
+    if (/^packs\/(demo|night_sky)\//.test(currentPackFilename || '') && !file.includes('/')) {
+        return getCategoryAssetPath(currentCategory) + file;
+    }
+    return '';
+}
+
 async function loadAssetPool() {
-    try {
-        const res = await fetch('/api/files');
-        if (!res.ok) throw new Error("Server API unavailable");
-        
-        const data = await res.json();
-        const rawFiles = data.files || [];
-        
-        processAssetList(rawFiles);
-        document.getElementById('server-status').innerText = "Connected";
-        document.getElementById('server-status').style.color = "green";
-        
-        // Auto-populate Unassigned category on load (Server Mode)
-        // syncAssets(true); // Silent sync - DISABLED to prevent zombie cards
-        
-        // Auto-match sounds to cards
-        autoMatchSounds();
-    } catch (e) {
-        console.log("Server offline or API failed", e);
-        document.getElementById('server-status').innerText = "Standalone Mode";
-        document.getElementById('server-status').style.color = "#666";
-        document.getElementById('manual-scan-container').style.display = 'block';
-        
-        // Try to load from cache
-        const loaded = await loadAssetsFromDB();
-        if (loaded) {
-            console.log("Assets loaded from cache.");
-            // Auto-populate Unassigned category on load (Cached Mode)
-            // syncAssets(true); // DISABLED to prevent zombie cards
-        }
+    // Static Pages games store imported files in this browser. Keep the
+    // bundled gallery separate so clearing an import cannot delete it.
+    document.getElementById('server-status').innerText = 'Standalone Mode';
+    document.getElementById('server-status').style.color = '#666';
+    await loadAssetsFromDB();
+    if (gameAssets.length) return;
+    for (const name of ['demo','night_sky']) {
+        try {
+            const base = 'packs/' + name + '/';
+            const response = await fetch(base + name + '.json?v=2026.12.22.1');
+            if (!response.ok) continue;
+            const {categories} = await response.json();
+            for (const [title, cards] of Object.entries(categories)) {
+                const folder = base + categoryToFolderName(title) + '/';
+                for (const card of cards) for (const f of [card.image,...card.sound]) {
+                    gameAssets.push(f.startsWith('packs/') ? f : folder + f);
+                }
+            }
+        } catch { /* A missing pack must not prevent opening local files. */ }
     }
 }
 
@@ -1383,7 +1364,9 @@ function renderCards() {
             const img = document.createElement('img');
             const lowerName = card.image.split('/').pop().toLowerCase();
             
-            if (card.image.startsWith('http') || card.image.startsWith('data:')) {
+            if (gameAsset(card.image) && !assetBlobs[lowerName]) {
+                img.src = gameAsset(card.image);
+            } else if (card.image.startsWith('http') || card.image.startsWith('data:')) {
                 img.src = card.image;
             } else if (assetBlobs && assetBlobs[lowerName]) {
                 // console.log(`Using blob for ${lowerName}`);
@@ -1685,7 +1668,7 @@ function renderCards() {
                             src = assetBlobs[lowerName];
                         } else {
                             // Try assets path first, but setup fallback
-                            src = s.startsWith('assets/') ? s : 'assets/' + s;
+                            src = gameAsset(s) || (s.startsWith('assets/') ? s : 'assets/' + s);
                             if (!s.startsWith('assets/')) fallbackSrc = s;
                         }
                         
@@ -2367,10 +2350,10 @@ function openAssetSelector(type, callback, multi = false) {
 }
 
 function updateSelectorList(type, query, callback) {
-    const filtered = assetPool.filter(f => {
+    const filtered = [...new Set([...assetPool,...gameAssets])].filter(f => {
         const ext = f.split('.').pop().toLowerCase();
         let matchesType = false;
-        if (type === 'image') matchesType = ['png','jpg','jpeg','gif','webp'].includes(ext);
+        if (type === 'image') matchesType = ['png','jpg','jpeg','gif','webp','svg'].includes(ext);
         else if (type === 'audio') matchesType = ['mp3','wav','ogg'].includes(ext);
         else matchesType = true;
         
@@ -2511,11 +2494,11 @@ function renderAssetList(containerId, files, onClick) {
         };
         
         const ext = file.split('.').pop().toLowerCase();
-        if (['png','jpg','jpeg','gif','webp'].includes(ext)) {
+        if (['png','jpg','jpeg','gif','webp','svg'].includes(ext)) {
             const img = document.createElement('img');
             const lowerName = file.split('/').pop().toLowerCase();
             
-            if (file.startsWith('http') || file.startsWith('data:')) {
+            if (file.startsWith('packs/') || file.startsWith('http') || file.startsWith('data:')) {
                 img.src = file;
             } else if (assetBlobs && assetBlobs[lowerName]) {
                 img.src = assetBlobs[lowerName];
@@ -2574,7 +2557,7 @@ function renderAssetList(containerId, files, onClick) {
                 stopGlobalAudio();
 
                 const lowerName = file.split('/').pop().toLowerCase();
-                let src = 'assets/' + file;
+                let src = file.startsWith('packs/') ? file : 'assets/' + file;
                 if (assetBlobs && assetBlobs[lowerName]) {
                     src = assetBlobs[lowerName];
                 }
@@ -2718,7 +2701,7 @@ function filterAssets(type) {
         const ext = f.split('.').pop().toLowerCase();
         let matchesType = true;
         if (type === 'image') {
-            matchesType = ['png','jpg','jpeg','gif','webp'].includes(ext);
+            matchesType = ['png','jpg','jpeg','gif','webp','svg'].includes(ext);
         } else if (type === 'audio') {
             matchesType = ['mp3','wav','ogg'].includes(ext);
         }
@@ -2853,7 +2836,7 @@ function syncAssets(silent = false) {
     
     console.log("Used images count:", usedImages.size);
 
-    const images = assetPool.filter(f => ['png','jpg','jpeg','gif','webp'].includes(f.split('.').pop().toLowerCase()));
+    const images = assetPool.filter(f => ['png','jpg','jpeg','gif','webp','svg'].includes(f.split('.').pop().toLowerCase()));
     const sounds = assetPool.filter(f => ['mp3','wav','ogg'].includes(f.split('.').pop().toLowerCase()));
     
     console.log(`Found ${images.length} images and ${sounds.length} sounds in pool.`);
@@ -3030,7 +3013,7 @@ function openPhotoEditor(imagePath, cardTitle = null) {
         src = assetBlobs[lowerName];
     } else {
         // Local file path
-        src = imagePath.startsWith('assets/') ? imagePath : 'assets/' + imagePath;
+        src = gameAsset(imagePath) || (imagePath.startsWith('assets/') ? imagePath : 'assets/' + imagePath);
     }
     
     // Function to load image into canvas
@@ -3765,7 +3748,7 @@ async function openAudioEditor(audioPath, cardTitle = null) {
     
     // ... existing loading code ...
     const lowerName = audioPath.split('/').pop().toLowerCase();
-    let src = 'assets/' + audioPath;
+    let src = gameAsset(audioPath) || (audioPath.startsWith('data:') ? audioPath : 'assets/' + audioPath);
     if (assetBlobs && assetBlobs[lowerName]) {
         src = assetBlobs[lowerName];
     }
@@ -5229,7 +5212,6 @@ function updateGameRegistry() {
         }
 
         // Use webkitRelativePath to get the full path within the selected folder
-        // webkitRelativePath looks like: "packs/adult_cartoons/adult_cartoons.json"
         // We need to ensure the path starts with "packs/"
         const packList = jsonFiles.map(f => {
             const relativePath = f.webkitRelativePath;

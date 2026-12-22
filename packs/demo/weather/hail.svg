@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128" stroke-linecap="round" stroke-linejoin="round">
+<title>Hail</title>
+<defs><linearGradient id="gray" x1=".35" x2=".65" y2="1"><stop stop-color="#c8dffc"/><stop offset=".58" stop-color="#96b1e9"/><stop offset="1" stop-color="#6a71b8"/></linearGradient>
+<linearGradient id="sky" x1=".35" x2=".65" y2="1"><stop stop-color="#efffff"/><stop offset=".58" stop-color="#89dfff"/><stop offset="1" stop-color="#42a8ed"/></linearGradient></defs>
+<g transform="translate(64 64) scale(.94) translate(-64 -64)">
+<path d="M25 62Q2 60 11 39Q13 31 27 32Q34 9 55 16Q72-1 90 19Q94 24 93 29Q119 19 117 49Q116 63 95 64L67 62Q54 71 39 62Z" fill="url(#gray)" stroke="#251f52" stroke-width="4.1"/>
+<path d="M14 46Q15 34 34 37Q32 19 58 23Q74 7 87 23Q69 19 66 30Q45 26 42 39Q26 36 14 46" fill="#dfedff" stroke="none"/>
+<g transform="translate(44 43) scale(0.76)">
+<ellipse cx="0" cy="0" rx="6" ry="7.7" fill="#251f52" stroke="none"/>
+<ellipse cx="-1.6" cy="-2.7" rx="2.25" ry="2.25" fill="#fff" stroke="none"/>
+<ellipse cx="2.2" cy="2" rx="1.1" ry="1.1" fill="#8e9eff" stroke="none"/>
+</g>
+<g transform="translate(128 0) scale(-1 1)">
+<g transform="translate(44 43) scale(0.76)">
+<ellipse cx="0" cy="0" rx="6" ry="7.7" fill="#251f52" stroke="none"/>
+<ellipse cx="-1.6" cy="-2.7" rx="2.25" ry="2.25" fill="#fff" stroke="none"/>
+<ellipse cx="2.2" cy="2" rx="1.1" ry="1.1" fill="#8e9eff" stroke="none"/>
+</g>
+</g>
+<ellipse cx="35" cy="50" rx="5.1" ry="2.448" fill="#ff897d" stroke="none"/>
+<g transform="translate(128 0) scale(-1 1)">
+<ellipse cx="35" cy="50" rx="5.1" ry="2.448" fill="#ff897d" stroke="none"/>
+</g>
+<ellipse cx="64" cy="52" rx="5" ry="6" fill="#251f52" stroke="none"/>
+<path d="M22 72L20 78M53 74L50 81M104 72L103 77M81 72L80 74" fill="none" stroke="#251f52" stroke-width="3.5"/>
+<g transform="translate(19 94) scale(0.98)">
+<path d="M-10 5L-7-8L3-11L11 0L6 11L-5 11Z" fill="url(#sky)" stroke="#251f52" stroke-width="3.5"/>
+<path d="M-7 3L-5-6L3-9L5-5L-1 1Z" fill="#fff" stroke="none"/>
+<path d="M2 2L9 0L5 9L-3 9Z" fill="#4f9ddb" stroke="none"/>
+</g>
+<g transform="translate(46 103) scale(1.12)">
+<path d="M-10 5L-7-8L3-11L11 0L6 11L-5 11Z" fill="url(#sky)" stroke="#251f52" stroke-width="3.5"/>
+<path d="M-7 3L-5-6L3-9L5-5L-1 1Z" fill="#fff" stroke="none"/>
+<path d="M2 2L9 0L5 9L-3 9Z" fill="#4f9ddb" stroke="none"/>
+</g>
+<g transform="translate(77 89) scale(1.04)">
+<path d="M-10 5L-7-8L3-11L11 0L6 11L-5 11Z" fill="url(#sky)" stroke="#251f52" stroke-width="3.5"/>
+<path d="M-7 3L-5-6L3-9L5-5L-1 1Z" fill="#fff" stroke="none"/>
+<path d="M2 2L9 0L5 9L-3 9Z" fill="#4f9ddb" stroke="none"/>
+</g>
+<g transform="translate(103 100) scale(1.25)">
+<path d="M-10 5L-7-8L3-11L11 0L6 11L-5 11Z" fill="url(#sky)" stroke="#251f52" stroke-width="3.5"/>
+<path d="M-7 3L-5-6L3-9L5-5L-1 1Z" fill="#fff" stroke="none"/>
+<path d="M2 2L9 0L5 9L-3 9Z" fill="#4f9ddb" stroke="none"/>
+</g>
+<path d="M6 112L11 110M20 115L25 108M65 108L70 111M78 111L82 106M112 116L119 111" fill="none" stroke="#251f52" stroke-width="3"/>
+</g>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128" stroke-linecap="round" stroke-linejoin="round">
+<title>Duck</title>
+<defs><linearGradient id="honey" x1=".35" x2=".65" y2="1"><stop stop-color="#ffe776"/><stop offset=".58" stop-color="#ffb72d"/><stop offset="1" stop-color="#ff6924"/></linearGradient>
+<linearGradient id="orange" x1=".35" x2=".65" y2="1"><stop stop-color="#ffc84d"/><stop offset=".58" stop-color="#ff9038"/><stop offset="1" stop-color="#f0522e"/></linearGradient>
+<linearGradient id="sunset" x1=".35" x2=".65" y2="1"><stop stop-color="#ff9d60"/><stop offset=".58" stop-color="#ff5643"/><stop offset="1" stop-color="#b82d51"/></linearGradient></defs>
+<g transform="translate(64 64) scale(.94) translate(-64 -64)">
+<path d="M14 78C4 43 27 24 54 24Q50 13 40 13Q63 5 69 22L79 13L79 26C107 34 122 59 112 88C100 126 26 133 14 78Z" fill="url(#honey)" stroke="#251f52" stroke-width="4.3"/>
+<path d="M23 54Q27 42 40 37" fill="none" stroke="#ffffff" stroke-width="3.3"/>
+<g transform="translate(41 59) scale(1)">
+<ellipse cx="0" cy="0" rx="6" ry="7.7" fill="#251f52" stroke="none"/>
+<ellipse cx="-1.6" cy="-2.7" rx="2.3" ry="2.3" fill="#fff" stroke="none"/>
+<ellipse cx="2.2" cy="2" rx="1.1" ry="1.1" fill="#8e9eff" stroke="none"/>
+</g>
+<g transform="translate(87 59) scale(1)">
+<ellipse cx="0" cy="0" rx="6" ry="7.7" fill="#251f52" stroke="none"/>
+<ellipse cx="-1.6" cy="-2.7" rx="2.3" ry="2.3" fill="#fff" stroke="none"/>
+<ellipse cx="2.2" cy="2" rx="1.1" ry="1.1" fill="#8e9eff" stroke="none"/>
+</g>
+<ellipse cx="31" cy="73" rx="7" ry="3.6" fill="#ff9258" stroke="none"/>
+<g transform="translate(128 0) scale(-1 1)">
+<ellipse cx="31" cy="73" rx="7" ry="3.6" fill="#ff9258" stroke="none"/>
+</g>
+<path d="M31 89Q39 115 64 111Q92 111 99 88Z" fill="url(#sunset)" stroke="#251f52" stroke-width="4.3"/>
+<path d="M20 85C22 78 37 83 49 72Q64 63 79 72C93 84 104 78 108 85C111 99 17 100 20 85Z" fill="url(#orange)" stroke="#251f52" stroke-width="4.3"/>
+<ellipse cx="55" cy="78" rx="1.9" ry="1.9" fill="#251f52" stroke="none"/>
+<g transform="translate(128 0) scale(-1 1)">
+<ellipse cx="55" cy="78" rx="1.9" ry="1.9" fill="#251f52" stroke="none"/>
+</g>
+<path d="M32 87L43 84" fill="none" stroke="#ffffff" stroke-width="3.3"/>
+</g>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128" stroke-linecap="round" stroke-linejoin="round">
+<title>Penguin</title>
+<defs><linearGradient id="milk" x1=".35" x2=".65" y2="1"><stop stop-color="#fffef6"/><stop offset=".58" stop-color="#fffaf2"/><stop offset="1" stop-color="#dcccf3"/></linearGradient>
+<linearGradient id="honey" x1=".35" x2=".65" y2="1"><stop stop-color="#ffe776"/><stop offset=".58" stop-color="#ffb72d"/><stop offset="1" stop-color="#ff6924"/></linearGradient>
+<linearGradient id="sunset" x1=".35" x2=".65" y2="1"><stop stop-color="#ff9d60"/><stop offset=".58" stop-color="#ff5643"/><stop offset="1" stop-color="#b82d51"/></linearGradient>
+<linearGradient id="dusk" x1=".35" x2=".65" y2="1"><stop stop-color="#7c7aa7"/><stop offset=".58" stop-color="#4f477a"/><stop offset="1" stop-color="#272152"/></linearGradient></defs>
+<g transform="translate(64 64) scale(.94) translate(-64 -64)">
+<path d="M35 66Q6 72 8 103Q22 103 34 91Z" fill="url(#dusk)" stroke="#251f52" stroke-width="4.3"/>
+<ellipse cx="42" cy="110" rx="17" ry="9" fill="url(#honey)" stroke="#251f52" stroke-width="4.3"/>
+<g transform="translate(128 0) scale(-1 1)">
+<path d="M35 66Q6 72 8 103Q22 103 34 91Z" fill="url(#dusk)" stroke="#251f52" stroke-width="4.3"/>
+<ellipse cx="42" cy="110" rx="17" ry="9" fill="url(#honey)" stroke="#251f52" stroke-width="4.3"/>
+</g>
+<path d="M23 64Q22 11 63 11Q106 11 105 64C115 119 13 119 23 64Z" fill="url(#dusk)" stroke="#251f52" stroke-width="4.3"/>
+<path d="M64 43C28 13 30 58 33 65C13 122 115 122 95 65C98 58 100 13 64 43Z" fill="url(#milk)" stroke="#251f52" stroke-width="2.8"/>
+<g transform="translate(47 55) scale(0.88)">
+<ellipse cx="0" cy="0" rx="6" ry="7.7" fill="#251f52" stroke="none"/>
+<ellipse cx="-1.6" cy="-2.7" rx="2.3" ry="2.3" fill="#fff" stroke="none"/>
+<ellipse cx="2.2" cy="2" rx="1.1" ry="1.1" fill="#8e9eff" stroke="none"/>
+</g>
+<g transform="translate(81 55) scale(0.88)">
+<ellipse cx="0" cy="0" rx="6" ry="7.7" fill="#251f52" stroke="none"/>
+<ellipse cx="-1.6" cy="-2.7" rx="2.3" ry="2.3" fill="#fff" stroke="none"/>
+<ellipse cx="2.2" cy="2" rx="1.1" ry="1.1" fill="#8e9eff" stroke="none"/>
+</g>
+<ellipse cx="43" cy="68" rx="7" ry="3.6" fill="#ff887b" stroke="none"/>
+<g transform="translate(128 0) scale(-1 1)">
+<ellipse cx="43" cy="68" rx="7" ry="3.6" fill="#ff887b" stroke="none"/>
+</g>
+<path d="M53 64Q64 54 75 64L64 73Z" fill="url(#honey)" stroke="#251f52" stroke-width="3"/>
+<path d="M45 82L64 88L83 82V98L64 92L45 98Z" fill="url(#sunset)" stroke="#251f52" stroke-width="3"/>
+<ellipse cx="64" cy="90" rx="5" ry="5" fill="#fa4d50" stroke="none"/>
+<path d="M39 27Q45 20 52 20" fill="none" stroke="#ffffff" stroke-width="3.3"/>
+</g>
+</svg>

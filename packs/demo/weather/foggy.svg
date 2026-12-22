@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128" stroke-linecap="round" stroke-linejoin="round">
+<title>Foggy</title>
+<defs><linearGradient id="milk" x1=".35" x2=".65" y2="1"><stop stop-color="#fffef6"/><stop offset=".58" stop-color="#fffaf2"/><stop offset="1" stop-color="#dcccf3"/></linearGradient>
+<linearGradient id="cream" x1=".35" x2=".65" y2="1"><stop stop-color="#fff6ce"/><stop offset=".58" stop-color="#ffe194"/><stop offset="1" stop-color="#eab563"/></linearGradient>
+<linearGradient id="sky" x1=".35" x2=".65" y2="1"><stop stop-color="#efffff"/><stop offset=".58" stop-color="#89dfff"/><stop offset="1" stop-color="#42a8ed"/></linearGradient>
+<linearGradient id="teal" x1=".35" x2=".65" y2="1"><stop stop-color="#89fff2"/><stop offset=".58" stop-color="#39d3c8"/><stop offset="1" stop-color="#187fb5"/></linearGradient>
+<linearGradient id="blue" x1=".35" x2=".65" y2="1"><stop stop-color="#8bdfff"/><stop offset=".58" stop-color="#438efb"/><stop offset="1" stop-color="#354cba"/></linearGradient></defs>
+<g transform="translate(64 64) scale(.94) translate(-64 -64)">
+<ellipse cx="48" cy="43" rx="28" ry="28" fill="url(#cream)" stroke="#251f52" stroke-width="3.5"/>
+<path d="M29 35Q33 25 42 24" fill="none" stroke="#fff" stroke-width="3.2"/>
+<g transform="translate(27 86) scale(0.8)">
+<path d="M-15 0L-6-18H-14L-5-34H-11L0-57L12-34H6L15-18H8L18 0Z" fill="url(#teal)" stroke="#251f52" stroke-width="3.8"/>
+<path d="M0-50V-5H-8L0-23H-5L3-37H-4" fill="#dcffff" stroke="none"/>
+</g>
+<g transform="translate(89 80) scale(1.1)">
+<path d="M-15 0L-6-18H-14L-5-34H-11L0-57L12-34H6L15-18H8L18 0Z" fill="url(#teal)" stroke="#251f52" stroke-width="3.8"/>
+<path d="M0-50V-5H-8L0-23H-5L3-37H-4" fill="#dcffff" stroke="none"/>
+</g>
+<g transform="translate(109 89) scale(0.68)">
+<path d="M-15 0L-6-18H-14L-5-34H-11L0-57L12-34H6L15-18H8L18 0Z" fill="url(#blue)" stroke="#251f52" stroke-width="3.8"/>
+<path d="M0-50V-5H-8L0-23H-5L3-37H-4" fill="#dcffff" stroke="none"/>
+</g>
+<path d="M13 50H36M76 35H108" fill="none" stroke="#251f52" stroke-width="6"/>
+<path d="M14 76Q2 77 8 65Q11 62 23 62Q27 49 41 53Q57 28 76 57Q96 47 99 64H113Q123 66 119 73Q117 76 110 76H98Q90 79 97 84H104Q112 87 105 93Q100 98 91 97H15Q4 97 9 89Q12 85 28 85Q34 81 26 76Z" fill="url(#milk)" stroke="#251f52" stroke-width="3.6"/>
+<path d="M14 89H39Q60 101 86 87H102Q109 92 99 94H15Q10 93 14 89" fill="#8ccadd" stroke="none"/>
+<path d="M40 67Q47 73 53 67" fill="none" stroke="#251f52" stroke-width="3.5"/>
+<g transform="translate(128 0) scale(-1 1)">
+<path d="M40 67Q47 73 53 67" fill="none" stroke="#251f52" stroke-width="3.5"/>
+</g>
+<path d="M61 75Q65 69 68 75" fill="none" stroke="#251f52" stroke-width="2.8"/>
+<ellipse cx="38" cy="76" rx="4.5" ry="2.16" fill="#ff897d" stroke="none"/>
+<g transform="translate(128 0) scale(-1 1)">
+<ellipse cx="38" cy="76" rx="4.5" ry="2.16" fill="#ff897d" stroke="none"/>
+</g>
+<rect x="31" y="103" width="63" height="11" rx="5.5" fill="url(#sky)" stroke="#251f52" stroke-width="3.4"/>
+<rect x="101" y="103" width="15" height="11" rx="5" fill="url(#milk)" stroke="#251f52" stroke-width="3.4"/>
+</g>
+</svg>

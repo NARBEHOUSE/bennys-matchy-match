@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128" stroke-linecap="round" stroke-linejoin="round">
+<title>Bike</title>
+<defs><linearGradient id="milk" x1=".35" x2=".65" y2="1"><stop stop-color="#fffef6"/><stop offset=".58" stop-color="#fffaf2"/><stop offset="1" stop-color="#dcccf3"/></linearGradient>
+<linearGradient id="honey" x1=".35" x2=".65" y2="1"><stop stop-color="#ffe776"/><stop offset=".58" stop-color="#ffb72d"/><stop offset="1" stop-color="#ff6924"/></linearGradient>
+<linearGradient id="dusk" x1=".35" x2=".65" y2="1"><stop stop-color="#7c7aa7"/><stop offset=".58" stop-color="#4f477a"/><stop offset="1" stop-color="#272152"/></linearGradient></defs>
+<g transform="translate(64 64) scale(.94) translate(-64 -64)">
+<g transform="translate(30 81)">
+<ellipse cx="0" cy="0" rx="22" ry="22" fill="url(#milk)" stroke="#251f52" stroke-width="5"/>
+<path d="M-16 0H16M0-16V16M-12-12L12 12M12-12L-12 12" fill="none" stroke="#a79cc7" stroke-width="1.8"/>
+<ellipse cx="0" cy="0" rx="4" ry="4" fill="#251f52" stroke="none"/>
+</g>
+<g transform="translate(98 81)">
+<ellipse cx="0" cy="0" rx="22" ry="22" fill="url(#milk)" stroke="#251f52" stroke-width="5"/>
+<path d="M-16 0H16M0-16V16M-12-12L12 12M12-12L-12 12" fill="none" stroke="#a79cc7" stroke-width="1.8"/>
+<ellipse cx="0" cy="0" rx="4" ry="4" fill="#251f52" stroke="none"/>
+</g>
+<path d="M28 81L45 54H90L63 81H28M63 81L41 41M98 81L85 35H76" fill="none" stroke="#251f52" stroke-width="9"/>
+<path d="M28 81L45 54H90L63 81H28M63 81L41 41M98 81L85 35H76" fill="none" stroke="#fa4d50" stroke-width="4"/>
+<rect x="27" y="36" width="28" height="9" rx="4" fill="url(#dusk)" stroke="#251f52" stroke-width="3"/>
+<ellipse cx="63" cy="81" rx="8" ry="8" fill="#251f52" stroke="none"/>
+<ellipse cx="63" cy="81" rx="4" ry="4" fill="#ffbf2f" stroke="none"/>
+<path d="M63 81L68 93H75" fill="none" stroke="#251f52" stroke-width="3.6"/>
+<path d="M89 33Q85 23 99 23Q111 23 108 34Z" fill="url(#honey)" stroke="#251f52" stroke-width="3.6"/>
+<path d="M94 21L94 18" fill="none" stroke="#251f52" stroke-width="3"/>
+<path d="M95 28L99 27" fill="none" stroke="#ffffff" stroke-width="3.3"/>
+</g>
+</svg>
