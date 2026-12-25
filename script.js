@@ -403,6 +403,7 @@ async function cyclePack(dir) {
 // --- Input Handling ---
 function setupInput() {
     document.addEventListener('keydown', (e) => {
+        if (cancelFileWarning(e)) return;
         if(window.classicChoiceDown?.(e))return;
         if(e.code==='NumpadEnter')e={code:'Enter',repeat:e.repeat,preventDefault:()=>{}};
         if (e.code === 'Space') {
@@ -656,7 +657,7 @@ function settingsMenu(paused) {
     add('Highlight Color',()=>highlightColors[settings.highlightColorIndex],cycle('highlightColorIndex',highlightColors.map((_,i)=>i)));
     add('Player 1 Color',()=>settings.p1Color,cycle('p1Color',basicColors,'p2Color'));
     add('Player 2 Color',()=>settings.p2Color,cycle('p2Color',basicColors,'p1Color'));
-    add('Auto Scan',()=>NarbeScanManager.getSettings().autoScan?'On · One switch':'Off · Two switches',()=>NarbeScanManager.toggleAutoScan());
+    add('Auto Scan',()=>NarbeScanManager.getSettings().autoScan?'On · One switch':'Off · Two switches',()=>NarbeScanManager.toggleAutoScan({refresh:paused ? renderPauseMenu : renderMenu}));
     add('Scan Speed',()=>NarbeScanManager.getScanInterval()/1000+' s',()=>NarbeScanManager.cycleScanSpeed());
     toggle('Sound Effects','sound');
     if (!paused) options.push({text:'Open Editor',action:()=>showEditorWarning()},{text:'Clear Local Cache',action:()=>clearLocalCache()});
@@ -664,7 +665,7 @@ function settingsMenu(paused) {
     return options;
 }
 
-const instructions = 'Choose a row, then a card. Find two pictures that match. Use Space to move or wait for Auto Scan. Press Enter to choose. Pause follows the last row. To hear row and cell numbers, turn on Text to Speech and Low Vision in Settings.';
+const instructions = () => 'Choose a row, then a card. Find two pictures that match. ' + window.NarbeSwitchInput.menuHint() + ' Pause follows the last row. To hear row and cell numbers, turn on Text to Speech and Low Vision in Settings.';
 function infoPage(name,message) {
     state.menuState=name;
     state.menuIndex=-1;
@@ -683,7 +684,7 @@ const menus = {
         { text: () => 'Game Source: '+sourceName(), action: () => cycleGameSource(), onPrev: () => cycleGameSource(-1) },
         { text: "Load Custom Game", action: () => showLoadWarning() },
         { text: "Settings", action: () => showSettingsMenu() },
-        { text: "How to Play", action: () => infoPage('guide',instructions) },
+        { text: "How to Play", action: () => infoPage('guide',instructions()) },
         { text: "Exit", action: () => {
             speak("Exiting to Hub");
             setTimeout(() => {
@@ -711,11 +712,11 @@ const menus = {
     result: [{text:'Play Again',action:replay},{text:'Main Menu',action:()=>showMainMenu()}],
     editorWarning: [
         { text: "Cancel", action: () => showSettingsMenu() },
-        { text: "Continue (Mouse Needed)", action: () => openEditor() }
+        { text: "Open Matchy Match Editor", action: () => openEditor() }
     ],
     loadWarning: [
         { text: "Cancel", action: () => showMainMenu() },
-        { text: "Select Folder", action: () => promptLoadGame() },
+        { text: "Select Folder", action: () => promptLoadGame() }
     ],
     difficulty: [
         { text: "Easy", action: () => startGame('easy') },
@@ -861,19 +862,39 @@ function showSettingsMenu() {
     renderMenu();
 }
 
-function showEditorWarning() {
-    infoPage('editorWarning','The editor opens in a new tab and requires a mouse and keyboard. Switch scanning will stop. Choose Cancel to keep playing.');
+const fileWarnings = {
+    editorWarning: 'The Matchy Match editor opens in a new tab and needs a mouse and keyboard. Switch scanning stops there. You may need help to return to the game.',
+    loadWarning: 'The folder picker opens so you can choose a custom game folder. Switch scanning stops there. You may need help to return to the game.'
+};
+function cancelFileWarning(e) {
+    if (state.mode !== 'menu' || !fileWarnings[state.menuState] ||
+        !['Escape','Backspace','BrowserBack'].includes(e.code)) return false;
+    e.preventDefault();
+    e.stopImmediatePropagation();
+    if (!e.repeat) menus[state.menuState][0].action();
+    return true;
 }
+function showFileWarning(name) {
+    state.menuState = name;
+    state.menuIndex = -1;
+    renderMenu();
+    const message = fileWarnings[name];
+    const ticket = window.NarbeVoiceManager ? NarbeVoiceManager.speak(message, {force:true}) : speak(message);
+    window.NarbeChoiceScanAdapter?.holdForSpeech(ticket, message);
+}
+function showEditorWarning() { showFileWarning('editorWarning'); }
 
 function openEditor() {
+    if (state.menuState !== 'editorWarning') return;
+    showSettingsMenu();
     window.open('editor.html', '_blank', 'noopener');
 }
 
-function showLoadWarning() {
-    infoPage('loadWarning','Selecting a folder requires a mouse. Switch scanning will stop. Cancel or select a folder.');
-}
+function showLoadWarning() { showFileWarning('loadWarning'); }
 
 function promptLoadGame() {
+    // If the native folder dialog is cancelled the player returns to a fresh menu.
+    showMainMenu();
     const input = document.createElement('input');
     input.type = 'file';
     input.webkitdirectory = true;
@@ -991,12 +1012,10 @@ function promptLoadGame() {
                 showMainMenu();
             } else {
                 speak("No valid game file found in folder.");
-                alert("No valid .json game file found in the selected folder.");
             }
         } catch (err) {
             console.error(err);
             speak("Error loading files");
-            alert("Error loading files");
         }
     };
     input.click();
@@ -1482,21 +1501,11 @@ function renderMenu() {
 
     container.appendChild(title);
 
-    if (state.menuState === 'editorWarning' || state.menuState === 'guide') {
+    if (fileWarnings[state.menuState] || state.menuState === 'guide') {
         const guide = document.createElement('p');
-        guide.textContent = state.menuState === 'guide' ? instructions : 'The editor opens in a new tab and requires a mouse and keyboard. Switch scanning will stop. Choose Cancel to keep playing.';
+        guide.textContent = state.menuState === 'guide' ? instructions() : fileWarnings[state.menuState];
+        guide.style.color = title.style.color;
         container.append(guide);
-    }
-    if (state.menuState === 'loadWarning') {
-        const info = document.createElement('div');
-        info.style.color = (t.bg === '#eee' || t.bg === 'white') ? 'black' : 'white';
-        info.style.marginBottom = '20px';
-        info.style.fontSize = '18px';
-        info.style.textAlign = 'center';
-        info.style.padding = '0 20px';
-        info.style.maxWidth = '600px';
-        info.innerText = "Choose a folder on this device. The file picker needs a mouse and cannot use switch scanning.";
-        container.appendChild(info);
     }
 
     const items = menus[state.menuState];
